@@ -1,0 +1,174 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>A request a contractor can price · Yonathan Goldschmidt</title>
+<meta name="description" content="Case study: the homeowner request flow of Beedy, redesigned from a five-step wizard to three steps and a project file that contractors read to price the job.">
+<meta name="theme-color" content="#172d44">
+<link rel="canonical" href="https://yonathanegr-cmyk.github.io/portfolio/case/request/">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://yonathanegr-cmyk.github.io/portfolio/case/request/">
+<meta property="og:title" content="A request a contractor can price">
+<meta property="og:description" content="Case study 01: the homeowner request flow of Beedy, from a five-step wizard to a project file.">
+<meta property="og:image" content="https://yonathanegr-cmyk.github.io/portfolio/case/request/img/hero-desktop.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap">
+<link rel="stylesheet" href="../../site.css">
+</head>
+<body class="cs">
+
+<header class="hero">
+  <div class="wrap">
+    <p class="back"><a href="../../">Yonathan Goldschmidt</a> / Case study 01</p>
+    <p class="kicker">Beedy · Homeowner request flow · June to November 2026</p>
+    <h1>A request a contractor can price</h1>
+    <p class="lead">Homeowners describe a job in their own words. Contractors need facts to price it. I redesigned the request four times in five months to close that gap without blocking anyone.</p>
+    <dl class="facts">
+      <div><dt>My role</dt><dd>Product design and every product decision. AI coding agents wrote the code from my specs.</dd></div>
+      <div><dt>Scope</dt><dd>Request flow, project file, confirmation page. Desktop and mobile, 8 languages.</dd></div>
+      <div><dt>Status</dt><dd>Live in Florida since September 2026. Too early for conversion figures.</dd></div>
+    </dl>
+    <figure class="hero-shot">
+      <img src="img/hero-desktop.jpg" width="1600" height="1000" alt="Beedy request page on desktop: the homeowner has chosen Renovation, typed the address 1200 Brickell Ave, Miami, and described the job: replace the bathtub with a walk-in shower, about 6 m2, second floor. A side panel explains that the assistant will prepare a project file next.">
+      <img class="phone" src="img/entry-m.jpg" width="600" height="1298" alt="The same request page on a phone, filled in, with the orange Review my request button.">
+    </figure>
+  </div>
+</header>
+
+<main>
+  <section class="section">
+    <div class="wrap"><div class="body">
+      <p class="kicker">The problem</p>
+      <h2>"My shower leaks" is not a quote</h2>
+      <p>To price a job, a contractor needs the size, the floor, the access, the timing and, ideally, a photo. A homeowner doesn't know which of these matter. Each missing fact costs a phone call, or ends in a vague quote with a wide price range.</p>
+      <p>The goal: get those facts at the first try, in the homeowner's words, without a long form that makes people give up.</p>
+    </div></div>
+  </section>
+
+  <section class="section alt">
+    <div class="wrap">
+      <div class="body">
+        <p class="kicker">Before · until August 2026</p>
+        <h2>A five-step wizard that could stop at step one</h2>
+        <p>The first version was a wizard. Step 1 asked for a description and a photo. In June I added a rule: Continue stays locked until the AI has read the photo. A photo is the best input for a quote, so I wanted every request to have an analysed one.</p>
+        <p>The cost showed up quickly. When the analysis failed, the homeowner was stuck on step 1, with no way around it.</p>
+      </div>
+      <div class="phones two">
+        <figure><img src="img/wizard-step1-m.jpg" width="600" height="1298" loading="lazy" alt="Old wizard, step 1 of 5: describe the problem, then Add photos or video, marked Required, with the message You must upload at least one photo or video to continue."><figcaption>Step 1 of 5. The photo is required.</figcaption></figure>
+        <figure><img src="img/wizard-blocked-m.jpg" width="600" height="1298" loading="lazy" alt="Old wizard after a photo upload: the Continue button is grey and reads Waiting for AI analysis to continue."><figcaption>After the upload, Continue waits for the AI. If the AI is down, nothing moves.</figcaption></figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap"><div class="body">
+      <p class="kicker">The hardest call</p>
+      <h2>The photo rule, decided four times</h2>
+      <p>Photos make better quotes. Forcing them can cost the request. I moved between the two more than once, and each change is in the product's history:</p>
+      <ol class="steps">
+        <li><time>June 5</time>Photo required. Continue locked until the AI analysis succeeds.</li>
+        <li><time>August 12</time>New flow: the photo is suggested once and never blocks. If the AI fails, a short form takes over and the request still goes out.</li>
+        <li><time>September 1</time>A gate again: by the third question, the homeowner uploads a file or says they have none.</li>
+        <li><time>September 24</time>A UX review of the flow found the gate blocking, easy to bypass and never explained. Now there is one rule for every kind of request: ten characters of description, or a file. The rule is written next to the button. The photo became advice, and "I don't have a photo" is passed on to the contractor as an answer.</li>
+      </ol>
+      <p class="takeaway"><strong>What I learned.</strong> A rule that blocks has to be visible and fair. If people can get around it, it only punishes the ones who follow it. And five interviews with homeowners in June would probably have saved me two of these four changes.</p>
+    </div></div>
+  </section>
+
+  <section class="section alt">
+    <div class="wrap">
+      <div class="body">
+        <p class="kicker">Exploration · October 2026</p>
+        <h2>Prototyped in HTML before touching production</h2>
+        <p>Before the redesign of the whole client journey, I built it as a clickable HTML prototype: six screens, from the need to the payment. I could test the order of the steps and the wording on a real phone in minutes, without touching production.</p>
+        <p>The prototype shows the project file as I want it: the assistant asks what a contractor would ask, and each answer lands in a file the companies read.</p>
+      </div>
+      <figure class="shot"><img src="img/proto-dossier.jpg" width="1600" height="1000" loading="lazy" alt="HTML prototype in French: Your project file is taking shape. On the left, the file with confirmed answers and steps to validate; on the right, the assistant asks which kind of shower the project needs."><figcaption>Prototype of the project file. I write my prototypes in French first, my native language.</figcaption></figure>
+      <div class="phones two">
+        <figure><img src="img/proto-dossier-m.jpg" width="600" height="1298" loading="lazy" alt="The prototype on a phone: the assistant asks which kind of shower to price, with three answer chips."><figcaption>The assistant asks one question at a time, with ready answers.</figcaption></figure>
+        <figure><img src="img/proto-review-m.jpg" width="600" height="1298" loading="lazy" alt="The prototype's last check on a phone: Your request is ready to go, with the work, the trade, the place and the files of the project."><figcaption>Last check before the request goes out.</figcaption></figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap">
+      <div class="body">
+        <p class="kicker">After · live today</p>
+        <h2>Three steps and one project file</h2>
+        <p>The request now runs in three steps: describe the job, plan it, review it. An assistant panel asks the follow-up questions (timing, floor, access) and fills the project file as you go. The homeowner reviews the file before it goes out, and signs in at the end with a six-digit code sent by email, no password.</p>
+      </div>
+      <div class="phones three">
+        <figure><img src="img/entry-m.jpg" width="600" height="1298" loading="lazy" alt="Step 1 on a phone: trade Renovation, address, and the job described in the homeowner's words."><figcaption>1. Describe the job in your own words. Photos help, they don't block.</figcaption></figure>
+        <figure><img src="img/review-m.jpg" width="600" height="1073" loading="lazy" alt="Step 3, Review and submit: the request card with timing As soon as possible and the address, each with an Edit link, and the Post my request button."><figcaption>3. Review the file. Only the company you choose sees the full address.</figcaption></figure>
+        <figure><img src="img/signin-m.jpg" width="600" height="1298" loading="lazy" alt="Sign-in sheet: Continue with Google, or a six-digit code sent by email, with a Verify button."><figcaption>Sign in last, with a code by email.</figcaption></figure>
+        <figure><img src="img/sent-m.jpg" width="600" height="1298" loading="lazy" alt="Your request is on its way: pros in your area are receiving it now, and a link to share the request with your own professional."><figcaption>Sent. Local pros get it, and you can invite your own.</figcaption></figure>
+        <figure><img src="img/offers-m.jpg" width="600" height="1298" loading="lazy" alt="The offers page: three offers, with the lowest total of 1,230.40 dollars and the first availability."><figcaption>Offers arrive on the same page, with the total and the first date available.</figcaption></figure>
+      </div>
+      <figure class="shot"><img src="img/company.jpg" width="1600" height="1000" loading="lazy" alt="Company side of Beedy: a received plumbing request opened in a side panel, with the file to review and a Prepare your reply button."><figcaption>The other side: a company opens the request file and prepares its offer. (A sample plumbing request from the demo data.)</figcaption></figure>
+      <p class="note">These screens come from the live code, run in a local sandbox with sample data and the AI switched off. That is why the assistant's questions appear in the prototype above and not here.</p>
+    </div>
+  </section>
+
+  <section class="section alt" id="receipt">
+    <div class="wrap">
+      <div class="body">
+        <p class="kicker">The confirmation page</p>
+        <h2>From 4.4 screens to one</h2>
+        <p>The page after sending repeated everything. A band of 16 tags copied facts already written below it, and cut the description to 50 characters right above the full text. On a phone it was 3,690 px tall: 4.4 screens.</p>
+        <p>I turned it into a receipt: what you sent, and what happens next. It fits in one screen. The details are still there, folded into three sections, including a new one that shows what the pros receive.</p>
+      </div>
+      <div class="compare">
+        <figure><img src="img/receipt-before-m.jpg" width="480" height="4542" loading="lazy" alt="The old confirmation page on a phone, full length: a long stack of tags, cards and repeated details."><figcaption>Before: 3,690 px.</figcaption></figure>
+        <figure><img src="img/receipt-after-m.jpg" width="480" height="1039" loading="lazy" alt="The new receipt on a phone: the request is sent, what happens next, and three folded sections."><figcaption>After: one screen.</figcaption></figure>
+        <figure><img src="img/receipt-after-open-m.jpg" width="480" height="2716" loading="lazy" alt="The new receipt with its three sections open: what you described, your photos and documents, and what the pros receive."><figcaption>After, all sections open: 2,207 px.</figcaption></figure>
+      </div>
+      <p class="note">Same request, same sample data, same phone width (390 px), shown at the same scale.</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap">
+      <div class="body">
+        <p class="kicker">Right to left</p>
+        <h2>The same flow in Hebrew and Arabic</h2>
+        <p>Beedy runs in 8 languages. In Hebrew and Arabic the whole layout mirrors: the steps, the panel, the buttons.</p>
+      </div>
+      <div class="phones two">
+        <figure><img src="img/rtl-he-m.jpg" width="600" height="1298" loading="lazy" alt="Step 2 of the request in Hebrew, laid out right to left."><figcaption>Step 2 in Hebrew.</figcaption></figure>
+        <figure><img src="img/rtl-ar-m.jpg" width="600" height="1298" loading="lazy" alt="Step 2 of the request in Arabic, laid out right to left."><figcaption>Step 2 in Arabic.</figcaption></figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="section alt">
+    <div class="wrap"><div class="body">
+      <p class="kicker">Outcome</p>
+      <h2>Live, and not measured yet</h2>
+      <p>The flow has been live in Florida since September 2026. It is too new for conversion figures, so I don't show any.</p>
+      <h3>What I would do next</h3>
+      <ul>
+        <li>Watch five homeowners write a real request, on their own phone.</li>
+        <li>Measure how many requests reach a first offer, and how long it takes.</li>
+        <li>Check if requests without a photo get fewer or wider offers. That number would settle the photo rule.</li>
+      </ul>
+      <p class="video"><a href="https://beedy.app">See Beedy live</a> · <a href="../../">Back to all work</a></p>
+    </div></div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <h2>Yonathan Goldschmidt</h2>
+    <ul>
+      <li><a href="mailto:yonathan.egr@gmail.com">yonathan.egr@gmail.com</a></li>
+      <li><a href="https://www.linkedin.com/in/yonathan-g-806021127">LinkedIn</a></li>
+      <li><a href="../../Yonathan-Goldschmidt-CV.pdf">CV (PDF)</a></li>
+    </ul>
+  </div>
+</footer>
+</body>
+</html>
