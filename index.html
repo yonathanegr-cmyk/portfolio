@@ -41,7 +41,7 @@
   <nav class="toc wrap" id="work" aria-label="Case studies">
     <p class="kicker">Selected work</p>
     <ol>
-      <li><a href="#request"><b>01</b><strong>A request a contractor can price</strong><span>From a 5-step wizard to a guided conversation</span></a></li>
+      <li><a href="case/request/"><b>01</b><strong>A request a contractor can price</strong><span>From a five-step wizard to three steps and a project file</span></a></li>
       <li><a href="#compare"><b>02</b><strong>Comparing offers on the same rows</strong><span>The total the client will pay, before they choose</span></a></li>
       <li><a href="#steps"><b>03</b><strong>Paying step by step, on evidence</strong><span>One step funded ahead, approved on photos</span></a></li>
       <li><a href="#agents"><b>04</b><strong>How I ship with AI agents</strong><span>Specs, pull requests and the checks that guard them</span></a></li>
@@ -51,61 +51,22 @@
   <!-- 01 -->
   <article class="case" id="request">
     <div class="wrap">
-      <p class="kicker">Case study 01 · Homeowner request · Jun to Nov 2026</p>
+      <p class="kicker">Case study 01 · Homeowner request flow · June to November 2026</p>
       <h2>A request a contractor can price</h2>
-      <p class="summary">A homeowner writes a few words about the job. An assistant asks the questions a contractor would ask, and the result is a project file that companies read to price their offer.</p>
+      <p class="summary">Homeowners describe a job in their own words. Contractors need facts to price it. I redesigned the request four times in five months to close that gap without blocking anyone.</p>
       <dl class="facts">
-        <div><dt>My role</dt><dd>Product design and every product call. AI agents wrote the code.</dd></div>
-        <div><dt>Scope</dt><dd>Request flow, project file, confirmation page. 8 languages.</dd></div>
-        <div><dt>Status</dt><dd>Live. 166 commits on this flow since August 2026.</dd></div>
+        <div><dt>My role</dt><dd>Product design and every product decision. AI coding agents wrote the code from my specs.</dd></div>
+        <div><dt>Scope</dt><dd>Request flow, project file, confirmation page. Desktop and mobile, 8 languages.</dd></div>
+        <div><dt>Status</dt><dd>Live in Florida since September 2026. Too early for conversion figures.</dd></div>
       </dl>
-
       <figure class="shot">
-        <a href="img/01-request.jpg"><picture><source media="(max-width: 47.99rem)" srcset="img/01-request-m.jpg" width="1000" height="1080"><img src="img/01-request.jpg" width="1600" height="1000" loading="lazy" alt="Request page: project name, trade, location and a free description on the left, plans and photos on the right."></picture></a>
-        <figcaption>The request page. Demo environment, sample data.</figcaption>
+        <a href="case/request/"><img src="case/request/img/hero-desktop.jpg" width="1600" height="1000" loading="lazy" alt="Beedy request page on desktop: Renovation, 1200 Brickell Ave, Miami, and the job described in the homeowner's words."></a>
+        <figcaption>The request page today, on desktop.</figcaption>
       </figure>
-
-      <div class="body">
-        <h3>The problem</h3>
-        <p>The first version was a five-step wizard, and it failed in ways I could list:</p>
-        <ul>
-          <li>"Step 1 of 5" became 7 or 8 steps once the AI questions arrived, so the progress bar went backwards.</li>
-          <li>A photo and a successful AI analysis were both required. When the AI provider was down, nobody could send a request.</li>
-          <li>Signing up by email at the end lost the whole request: the confirmation link opened in another tab.</li>
-          <li>Contractors often received "New service request" as the only description.</li>
-        </ul>
-
-        <h3>Constraints</h3>
-        <ul>
-          <li>The client stays anonymous until they publish. A company sees the address only after the client accepts its offer.</li>
-          <li>AI calls are rate-limited per visitor, and one conversation makes many calls.</li>
-          <li>Answers come back as structured data, not streamed text, so the wait needs its own design.</li>
-          <li>Every string ships in 8 languages (11 regional variants), including Hebrew and Arabic.</li>
-        </ul>
-
-        <h3>How it evolved</h3>
-        <ol class="steps">
-          <li><time>June 2026</time>I blocked "Continue" until the AI photo analysis succeeded. Requests stopped arriving half empty, but the AI became a single point of failure.</li>
-          <li><time>August 2026</time>Agents mapped the old wizard end to end and listed ten open questions for me. I answered them, then validated a new design on an interactive prototype: a short scripted conversation in six phases, with the AI used only for the follow-up questions. Photos strongly encouraged, never required. A local draft, so a refresh loses nothing. A 6-digit code inside the thread instead of an email link.</li>
-          <li><time>August to September 2026</time>"Extend my house" used to mean five unrelated requests. A request that spans several trades now opens a project, with one part per trade.</li>
-          <li><time>September 2026</time>The confirmation page was 3,536&nbsp;px tall on a phone: 4.4 screens, 679&nbsp;px of it repeated. I cut it to a receipt, one summary card and three collapsed sections.</li>
-          <li><time>September 2026</time>An audit of the full flow returned 57 findings. Nine changes I asked for shipped as ten pull requests over two days.</li>
-          <li><time>October 2026</time>A second audit, this time with real AI calls. A turn that asked nothing still cost 8,333 input tokens, and publishing took 8.7&nbsp;s with AI against 49&nbsp;ms without. The customer-facing fixes shipped the next day.</li>
-        </ol>
-
-        <h3>What I ruled out</h3>
-        <ul class="out">
-          <li><strong>Blocking on photos and AI analysis.</strong> My own June decision, reversed in August: a request should never depend on a third-party model being up.</li>
-          <li><strong>A price estimate on large projects.</strong> A number produced by a model becomes a promise, then a dispute.</li>
-          <li><strong>The confirmation email link.</strong> Replaced by a code typed in the same screen.</li>
-          <li><strong>Publishing every part of a project at once.</strong> Each part goes out on its own, when the client is ready.</li>
-        </ul>
-
-        <h3>Outcome</h3>
-        <p>Live in production. A request now ends with a project file: the client's words, their answers, the suggested work steps and their plans. It is what companies read before they price, and the address stays hidden until the client chooses.</p>
-
-        <p class="video"><a href="https://youtu.be/icHGkOKjvtI">Watch the homeowner flow, 60&nbsp;s</a></p>
-      </div>
+      <ul class="cta">
+        <li><a class="btn primary" href="case/request/">Read the case study</a></li>
+        <li><a class="btn" href="https://youtu.be/icHGkOKjvtI">Watch the flow, 60&nbsp;s</a></li>
+      </ul>
     </div>
   </article>
 
