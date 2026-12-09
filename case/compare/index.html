@@ -26,65 +26,73 @@
     <p class="kicker">Beedy · Offer comparison · June to November 2026</p>
     <h1>Comparing offers on the same rows</h1>
     <p class="lead">Up to three offers side by side, with the total the client will actually pay, before they choose.</p>
+    <dl class="facts ba">
+      <div><dt>Before</dt><dd>A list of cards with the company's price. Fees came later, at checkout.</dd></div>
+      <div><dt>After</dt><dd>Up to three offers on the same rows, with the fees in every total.</dd></div>
+    </dl>
     <dl class="facts">
-        <div><dt>My role</dt><dd>Product design and product calls. Mockup reviewed before any code.</dd></div>
-        <div><dt>Scope</dt><dd>Offer list, comparison table, fees shown to the client.</dd></div>
-        <div><dt>Status</dt><dd>Live since October 2026, four fixes after launch.</dd></div>
-      </dl>
+      <div><dt>My role</dt><dd>Product design and product calls. Mockup reviewed before any code.</dd></div>
+      <div><dt>Scope</dt><dd>Offer list, comparison table, fees shown to the client.</dd></div>
+      <div><dt>Status</dt><dd>Live since October 2026, four fixes after launch.</dd></div>
+    </dl>
     <figure class="shot pan">
-        <a href="../../img/02-compare.jpg"><picture><source media="(max-width: 47.99rem)" srcset="../../img/02-compare-m.jpg" width="1720" height="1300"><img src="../../img/02-compare.jpg" width="1600" height="1000" alt="Comparison table of three offers: service amount, Beedy fee, match fee, total with fees and taxes, availability, duration, reviews, distance and what the quote includes."></picture></a>
-        <figcaption><span class="m-only">Swipe sideways to see the three offers. </span>The comparison, opened from the offer list. Demo environment, sample data.</figcaption>
-      </figure>
+      <a href="../../img/02-compare.jpg"><picture><source media="(max-width: 47.99rem)" srcset="../../img/02-compare-m.jpg" width="1720" height="1300"><img src="../../img/02-compare.jpg" width="1600" height="1000" alt="Comparison table of three offers: service amount, Beedy fee, match fee, total with fees and taxes, availability, duration, reviews, distance and what the quote includes."></picture></a>
+      <figcaption><span class="m-only">Swipe sideways to see the three offers. </span>The comparison, opened from the offer list. Demo environment, sample data.</figcaption>
+    </figure>
   </div>
 </header>
 
 <main>
   <section class="section">
-    <div class="wrap">
-      <div class="body">
-        <h3>The problem</h3>
-        <p>Offers arrived as a list of cards, and the cards gave weak or wrong signals:</p>
-        <ul>
-          <li>A company that sent several offers showed up as several cards.</li>
-          <li>A "Best value" pill appeared on every card when prices tied.</li>
-          <li>"Fastest" and "Cheapest" badges showed hard-coded values, even with no offers at all.</li>
-          <li>The price on a card was the company's price. Fees came later, at checkout.</li>
-        </ul>
+    <div class="wrap"><div class="body">
+      <p class="kicker">The problem</p>
+      <h2>Cards that could not be compared</h2>
+      <p>Offers arrived as a list of cards, and the cards gave weak or wrong signals. A company that sent several offers showed up as several cards. A "Best value" pill appeared on every card when prices tied. And the price on a card was the company's price: fees came later, at checkout.</p>
+    </div></div>
+  </section>
 
-        <h3>Constraints</h3>
-        <ul>
-          <li>Every total comes from the server. The screen never computes its own amount.</li>
-          <li>Fees depend on how the company was found: one that Beedy matched carries a match fee, one the client brought does not.</li>
-          <li>Prices are compared only when the offers use the same currency.</li>
-          <li>It has to work on a 376&nbsp;px phone and in right-to-left languages.</li>
-        </ul>
+  <section class="section alt">
+    <div class="wrap"><div class="body">
+      <p class="kicker">Decision 1</p>
+      <h2>The same rows for every offer</h2>
+      <p>I asked to see mockups before any code. The comparison was specified as fixed rows: total, service, fees, taxes, schedule, duration, reviews, distance, what is included and what to clarify. The client picks two or three offers and reads them line by line.</p>
+      <p>On a phone the table keeps its columns and scrolls sideways inside its own window, 342&nbsp;px wide on a 376&nbsp;px screen.</p>
+      <p class="takeaway"><strong>Ruled out.</strong> Turning the table back into stacked cards on a phone. Cards are what made the offers hard to compare.</p>
+    </div></div>
+  </section>
 
-        <h3>How it evolved</h3>
-        <ol class="steps">
-          <li><time>June 2026</time>One card per company, with tabs for its offers. I removed the "Best value" pill.</li>
-          <li><time>August 2026</time>Removed the fake "Fastest" and "Cheapest" values.</li>
-          <li><time>October 2026</time>I asked to see mockups before any integration. The comparison was specified as fixed rows: total, service, fees, taxes, schedule, duration, reviews, distance, what is included and what to clarify. Validated and built the same day.</li>
-          <li><time>October 2026</time>A parity review against the mockup found the built table showing service prices only. Fixed to the full server totals the same day.</li>
-          <li><time>October 2026</time>New companies showed "(0)" completed jobs, a zero the data did not support. The count now appears only from one job up.</li>
-          <li><time>November 2026</time>Added the match-fee row when the fee model changed, and hid the tax row when no quote carries tax.</li>
-        </ol>
+  <section class="section">
+    <div class="wrap"><div class="body">
+      <p class="kicker">Decision 2</p>
+      <h2>The total the client pays, from the server</h2>
+      <p>Every total comes from the server. The screen never computes its own amount. Fees depend on how the company was found: one that Beedy matched carries a match fee, one the client brought does not.</p>
+      <p>A parity review against the mockup found the built table showing service prices only. It was fixed to the full server totals the same day.</p>
+      <p class="takeaway"><strong>Ruled out.</strong> Showing the company's price and adding the fees at checkout, as the cards did.</p>
+    </div></div>
+  </section>
 
-        <h3>Trade-off on mobile</h3>
-        <p>On a phone the table keeps its columns and scrolls sideways inside its own window, 342&nbsp;px wide on a 376&nbsp;px screen. It does not turn back into stacked cards.</p>
+  <section class="section alt">
+    <div class="wrap"><div class="body">
+      <p class="kicker">Decision 3</p>
+      <h2>Show only what the data supports</h2>
+      <p>New companies showed "(0)" completed jobs, a zero the data did not support. The count now appears only from one job up. The tax row is hidden when no quote carries tax, and prices are compared only when the offers use the same currency.</p>
+      <p class="takeaway"><strong>Ruled out.</strong> Badges that rank offers for the client ("Best value", "Cheapest", "Fastest"). They were wrong on ties and when data was missing.</p>
+    </div></div>
+  </section>
 
-        <h3>What I ruled out</h3>
-        <ul class="out">
-          <li><strong>Badges that rank offers for the client</strong> ("Best value", "Cheapest", "Fastest"). They were wrong on ties and when data was missing.</li>
-        </ul>
-
-        <h3>Outcome</h3>
-        <p>Live since October 2026. The client shortlists two or three offers, reads them on the same rows with fees included, then books. 92 tests across 16 files cover the offer list, map, comparison and offer detail.</p>
-
-        <h3>What I learned</h3>
-        <p>Show only what the data supports. The ranking badges were wrong on ties and when data was missing, and "(0)" completed jobs was a zero the data did not support. Both are gone.</p>
-        <p class="video"><a href="https://youtu.be/icHGkOKjvtI">Watch a homeowner compare offers, 60&nbsp;s</a> · <a class="pd-only" href="../../">Back to all work</a><a class="pm-only" href="../../pm/">Back to all work</a></p>
-      </div>
-    </div>
+  <section class="section">
+    <div class="wrap"><div class="body">
+      <p class="kicker">Outcome</p>
+      <h2>Live since October 2026</h2>
+      <p>The client shortlists two or three offers, reads them on the same rows with fees included, then books. 92 tests across 16 files cover the offer list, map, comparison and offer detail. It is too new for usage figures, so I don't show any.</p>
+      <h3>What I will measure</h3>
+      <ul>
+        <li>How many clients open the comparison before they book.</li>
+        <li>Whether they book the lowest total, or choose on the date, the reviews or the distance.</li>
+        <li>How often a client still writes to a company to ask what its price includes.</li>
+      </ul>
+      <p class="video"><a href="https://youtu.be/icHGkOKjvtI">Watch a homeowner compare offers, 60&nbsp;s</a> · <a class="pd-only" href="../../">Back to all work</a><a class="pm-only" href="../../pm/">Back to all work</a></p>
+    </div></div>
   </section>
 </main>
 

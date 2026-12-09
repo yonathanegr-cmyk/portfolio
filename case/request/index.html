@@ -25,7 +25,11 @@
     <p class="back"><a class="pd-only" href="../../">Yonathan Goldschmidt</a><a class="pm-only" href="../../pm/">Yonathan Goldschmidt</a> / Case study</p>
     <p class="kicker">Beedy · Homeowner request flow · June to November 2026</p>
     <h1>A request a contractor can price</h1>
-    <p class="lead">Homeowners describe a job in their own words. Contractors need facts to price it. I redesigned the request four times in five months to close that gap without blocking anyone.</p>
+    <p class="lead">Homeowners describe a job in their own words. Contractors need facts to price it. I redesigned the request to close that gap without blocking anyone.</p>
+    <dl class="facts ba">
+      <div><dt>Before</dt><dd>A five-step wizard. Continue stayed locked until the AI had read a photo.</dd></div>
+      <div><dt>After</dt><dd>Three steps and a project file. A photo helps, it does not block.</dd></div>
+    </dl>
     <dl class="facts">
       <div><dt>My role</dt><dd>Product design and every product decision. AI coding agents wrote the code from my specs.</dd></div>
       <div><dt>Scope</dt><dd>Request flow, project file, confirmation page. Desktop and mobile, 8 languages.</dd></div>
@@ -44,52 +48,30 @@
       <p class="kicker">The problem</p>
       <h2>"My shower leaks" is not a quote</h2>
       <p>To price a job, a contractor needs the size, the floor, the access, the timing and, ideally, a photo. A homeowner doesn't know which of these matter. Each missing fact costs a phone call, or ends in a vague quote with a wide price range.</p>
-      <p>The goal: get those facts at the first try, in the homeowner's words, without a long form that makes people give up.</p>
     </div></div>
   </section>
 
   <section class="section alt">
     <div class="wrap">
       <div class="body">
-        <p class="kicker">Before · until August 2026</p>
-        <h2>A five-step wizard that could stop at step one</h2>
-        <p>The first version was a wizard. Step 1 asked for a description and a photo. In June I added a rule: Continue stays locked until the AI has read the photo. A photo is the best input for a quote, so I wanted every request to have an analysed one.</p>
-        <p>The cost showed up quickly. When the analysis failed, the homeowner was stuck on step 1, with no way around it.</p>
+        <p class="kicker">Decision 1</p>
+        <h2>The photo is advice, not a gate</h2>
+        <p>Photos make better quotes. Forcing them can cost the request. I changed the rule four times.</p>
+        <table class="rules">
+          <thead><tr><th>2026</th><th>The rule</th><th>Does it block?</th></tr></thead>
+          <tbody>
+            <tr><td>June 5</td><td>Photo required. Continue stays locked until the AI has read it.</td><td>Yes. If the analysis failed, the homeowner was stuck.</td></tr>
+            <tr><td>Aug 12</td><td>Photo suggested once. If the AI fails, a short form takes over.</td><td>No.</td></tr>
+            <tr><td>Sept 1</td><td>By the third question, upload a file or say you have none.</td><td>Yes, a gate again.</td></tr>
+            <tr><td>Sept 24</td><td>Ten characters of description, or a file. Written next to the button.</td><td>Only an empty request.</td></tr>
+          </tbody>
+        </table>
+        <p>A UX review of the flow found the September gate blocking, easy to bypass and never explained. Five interviews with homeowners in June would probably have saved me two of these four changes.</p>
+        <p class="takeaway"><strong>Ruled out.</strong> A required photo and a required AI analysis. A rule that blocks has to be visible and fair.</p>
       </div>
       <div class="phones two">
-        <figure><img src="img/wizard-step1-m.jpg" width="600" height="1298" loading="lazy" alt="Old wizard, step 1 of 5: describe the problem, then Add photos or video, marked Required, with the message You must upload at least one photo or video to continue."><figcaption>Step 1 of 5. The photo is required.</figcaption></figure>
-        <figure><img src="img/wizard-blocked-m.jpg" width="600" height="1298" loading="lazy" alt="Old wizard after a photo upload: the Continue button is grey and reads Waiting for AI analysis to continue."><figcaption>After the upload, Continue waits for the AI. If the AI is down, nothing moves.</figcaption></figure>
-      </div>
-    </div>
-  </section>
-
-  <section class="section">
-    <div class="wrap"><div class="body">
-      <p class="kicker">The hardest call</p>
-      <h2>The photo rule, decided four times</h2>
-      <p>Photos make better quotes. Forcing them can cost the request. I moved between the two more than once, and each change is in the product's history:</p>
-      <ol class="steps">
-        <li><time>June 5</time>Photo required. Continue locked until the AI analysis succeeds.</li>
-        <li><time>August 12</time>New flow: the photo is suggested once and never blocks. If the AI fails, a short form takes over and the request still goes out.</li>
-        <li><time>September 1</time>A gate again: by the third question, the homeowner uploads a file or says they have none.</li>
-        <li><time>September 24</time>A UX review of the flow found the gate blocking, easy to bypass and never explained. Now there is one rule for every kind of request: ten characters of description, or a file. The rule is written next to the button. The photo became advice, and "I don't have a photo" is passed on to the contractor as an answer.</li>
-      </ol>
-      <p class="takeaway"><strong>What I learned.</strong> A rule that blocks has to be visible and fair. If people can get around it, it only punishes the ones who follow it. And five interviews with homeowners in June would probably have saved me two of these four changes.</p>
-    </div></div>
-  </section>
-
-  <section class="section alt">
-    <div class="wrap">
-      <div class="body">
-        <p class="kicker">Exploration · October 2026</p>
-        <h2>Prototyped in HTML before touching production</h2>
-        <p>Before the redesign of the whole client journey, I built it as a clickable HTML prototype: six screens, from the need to the payment. I could test the order of the steps and the wording on a real phone in minutes, without touching production.</p>
-        <p>The prototype shows the project file as I want it: the assistant asks what a contractor would ask, and each answer lands in a file the companies read.</p>
-      </div>
-      <figure class="shot"><img src="img/proto-dossier.jpg" width="1600" height="1000" loading="lazy" alt="HTML prototype in French: Your project file is taking shape. On the left, the file with confirmed answers and steps to validate; on the right, the assistant asks which kind of shower the project needs."><figcaption>Prototype of the project file. I write my prototypes in French first, my native language.</figcaption></figure>
-      <div class="phones two">
-        <figure><img src="img/proto-dossier-m.jpg" width="600" height="1298" loading="lazy" alt="The prototype on a phone: the assistant asks which kind of shower to price, with three answer chips."><figcaption>The assistant asks one question at a time, with ready answers.</figcaption></figure>
-        <figure><img src="img/proto-review-m.jpg" width="600" height="1298" loading="lazy" alt="The prototype's last check on a phone: Your request is ready to go, with the work, the trade, the place and the files of the project."><figcaption>Last check before the request goes out.</figcaption></figure>
+        <figure><img src="img/wizard-step1-m.jpg" width="600" height="1298" loading="lazy" alt="Old wizard, step 1 of 5: describe the problem, then Add photos or video, marked Required, with the message You must upload at least one photo or video to continue."><figcaption>June: step 1 of 5, the photo is required.</figcaption></figure>
+        <figure><img src="img/wizard-blocked-m.jpg" width="600" height="1298" loading="lazy" alt="Old wizard after a photo upload: the Continue button is grey and reads Waiting for AI analysis to continue."><figcaption>Continue waits for the AI.</figcaption></figure>
       </div>
     </div>
   </section>
@@ -97,36 +79,44 @@
   <section class="section">
     <div class="wrap">
       <div class="body">
-        <p class="kicker">After · live today</p>
-        <h2>Three steps and one project file</h2>
-        <p>The request now runs in three steps: describe the job, plan it, review it. An assistant panel asks the follow-up questions (timing, floor, access) and fills the project file as you go. The homeowner reviews the file before it goes out, and signs in at the end with a six-digit code sent by email, no password.</p>
+        <p class="kicker">Decision 2</p>
+        <h2>Three steps and a project file, prototyped first</h2>
+        <p>I first built the journey as a clickable HTML prototype, six screens from the need to the payment, to try the steps and the wording on a real phone.</p>
+        <p>Live today, the request runs in three steps: describe the job, plan it, review it. An assistant asks what a contractor would ask (timing, floor, access), and each answer lands in a project file the companies read. The homeowner signs in last, with a six-digit code sent by email.</p>
+        <p class="takeaway"><strong>Ruled out.</strong> A confirmation link by email. It opened in another tab, and the request was lost.</p>
+      </div>
+      <figure class="shot"><img src="img/proto-dossier.jpg" width="1600" height="1000" loading="lazy" alt="HTML prototype in French: Your project file is taking shape. On the left, the file with confirmed answers and steps to validate; on the right, the assistant asks which kind of shower the project needs."><figcaption>The prototype of the project file, written in French first.</figcaption></figure>
+      <div class="phones two">
+        <figure><img src="img/proto-dossier-m.jpg" width="600" height="1298" loading="lazy" alt="The prototype on a phone: the assistant asks which kind of shower to price, with three answer chips."><figcaption>Prototype: one question at a time.</figcaption></figure>
+        <figure><img src="img/proto-review-m.jpg" width="600" height="1298" loading="lazy" alt="The prototype's last check on a phone: Your request is ready to go, with the work, the trade, the place and the files of the project."><figcaption>Prototype: last check before sending.</figcaption></figure>
       </div>
       <div class="phones three">
-        <figure><img src="img/entry-m.jpg" width="600" height="1298" loading="lazy" alt="Step 1 on a phone: trade Renovation, address, and the job described in the homeowner's words."><figcaption>1. Describe the job in your own words. Photos help, they don't block.</figcaption></figure>
-        <figure><img src="img/review-m.jpg" width="600" height="1073" loading="lazy" alt="Step 3, Review and submit: the request card with timing As soon as possible and the address, each with an Edit link, and the Post my request button."><figcaption>3. Review the file. Only the company you choose sees the full address.</figcaption></figure>
+        <figure><img src="img/entry-m.jpg" width="600" height="1298" loading="lazy" alt="Step 1 on a phone: trade Renovation, address, and the job described in the homeowner's words."><figcaption>Live, step 1: describe the job.</figcaption></figure>
+        <figure><img src="img/review-m.jpg" width="600" height="1073" loading="lazy" alt="Step 3, Review and submit: the request card with timing As soon as possible and the address, each with an Edit link, and the Post my request button."><figcaption>Step 3: review. Only the company you choose sees the address.</figcaption></figure>
         <figure><img src="img/signin-m.jpg" width="600" height="1298" loading="lazy" alt="Sign-in sheet: Continue with Google, or a six-digit code sent by email, with a Verify button."><figcaption>Sign in last, with a code by email.</figcaption></figure>
-        <figure><img src="img/sent-m.jpg" width="600" height="1298" loading="lazy" alt="Your request is on its way: pros in your area are receiving it now, and a link to share the request with your own professional."><figcaption>Sent. Local pros get it, and you can invite your own.</figcaption></figure>
-        <figure><img src="img/offers-m.jpg" width="600" height="1298" loading="lazy" alt="The offers page: three offers, with the lowest total of 1,230.40 dollars and the first availability."><figcaption>Offers arrive on the same page, with the total and the first date available.</figcaption></figure>
+        <figure><img src="img/sent-m.jpg" width="600" height="1298" loading="lazy" alt="Your request is on its way: pros in your area are receiving it now, and a link to share the request with your own professional."><figcaption>Sent to local pros.</figcaption></figure>
+        <figure><img src="img/offers-m.jpg" width="600" height="1298" loading="lazy" alt="The offers page: three offers, with the lowest total of 1,230.40 dollars and the first availability."><figcaption>Offers arrive on the same page.</figcaption></figure>
       </div>
-      <figure class="shot"><img src="img/company.jpg" width="1600" height="1000" loading="lazy" alt="Company side of Beedy: a received plumbing request opened in a side panel, with the file to review and a Prepare your reply button."><figcaption>The other side: a company opens the request file and prepares its offer. (A sample plumbing request from the demo data.)</figcaption></figure>
-      <p class="note">These screens come from the live code, run in a local sandbox with sample data and the AI switched off. That is why the assistant's questions appear in the prototype above and not here.</p>
+      <figure class="shot"><img src="img/company.jpg" width="1600" height="1000" loading="lazy" alt="Company side of Beedy: a received plumbing request opened in a side panel, with the file to review and a Prepare your reply button."><figcaption>The other side: a company opens the file and prepares its offer.</figcaption></figure>
+      <p class="note">Live screens run locally with sample data and the AI off: the assistant's questions show in the prototype only.</p>
     </div>
   </section>
 
   <section class="section alt" id="receipt">
     <div class="wrap">
       <div class="body">
-        <p class="kicker">The confirmation page</p>
-        <h2>From 4.4 screens to one</h2>
-        <p>The page after sending repeated everything. A band of 16 tags copied facts already written below it, and cut the description to 50 characters right above the full text. On a phone it was 3,690 px tall: 4.4 screens.</p>
-        <p>I turned it into a receipt: what you sent, and what happens next. It fits in one screen. The details are still there, folded into three sections, including a new one that shows what the pros receive.</p>
+        <p class="kicker">Decision 3</p>
+        <h2>A receipt after sending: from 4.4 screens to one</h2>
+        <p>The page after sending repeated everything. A band of 16 tags copied facts already written below it. On a phone it was 3,690&nbsp;px tall: 4.4 screens.</p>
+        <p>I turned it into a receipt: what you sent, and what happens next. It fits in one screen. The details are folded into three sections, including a new one that shows what the pros receive.</p>
+        <p class="takeaway"><strong>Ruled out.</strong> Repeating the whole request on the confirmation page.</p>
       </div>
       <div class="compare">
         <figure><img src="img/receipt-before-m.jpg" width="480" height="4542" loading="lazy" alt="The old confirmation page on a phone, full length: a long stack of tags, cards and repeated details."><figcaption>Before: 3,690 px.</figcaption></figure>
         <figure><img src="img/receipt-after-m.jpg" width="480" height="1039" loading="lazy" alt="The new receipt on a phone: the request is sent, what happens next, and three folded sections."><figcaption>After: one screen.</figcaption></figure>
         <figure><img src="img/receipt-after-open-m.jpg" width="480" height="2716" loading="lazy" alt="The new receipt with its three sections open: what you described, your photos and documents, and what the pros receive."><figcaption>After, all sections open: 2,207 px.</figcaption></figure>
       </div>
-      <p class="note">Same request, same sample data, same phone width (390 px), shown at the same scale.</p>
+      <p class="note">Same request, same phone width (390 px), same scale.</p>
     </div>
   </section>
 
@@ -147,15 +137,15 @@
   <section class="section alt">
     <div class="wrap"><div class="body">
       <p class="kicker">Outcome</p>
-      <h2>Live, and not measured yet</h2>
-      <p>The flow has been live in Florida since September 2026. It is too new for conversion figures, so I don't show any.</p>
-      <h3>What I would do next</h3>
+      <h2>Live since September 2026</h2>
+      <p>The flow is live in Florida. It is too new for conversion figures, so I don't show any.</p>
+      <h3>What I will measure</h3>
       <ul>
-        <li>Watch five homeowners write a real request, on their own phone.</li>
-        <li>Measure how many requests reach a first offer, and how long it takes.</li>
-        <li>Check if requests without a photo get fewer or wider offers. That number would settle the photo rule.</li>
+        <li>First, I will watch five homeowners write a real request, on their own phone.</li>
+        <li>How many requests reach a first offer, and how long it takes.</li>
+        <li>Whether requests without a photo get fewer or wider offers. That number would settle the photo rule.</li>
       </ul>
-      <p class="video"><a href="https://beedy.app">See Beedy live</a> · <a class="pd-only" href="../../">Back to all work</a><a class="pm-only" href="../../pm/">Back to all work</a></p>
+      <p class="video"><a href="https://youtu.be/icHGkOKjvtI">Watch the flow, 60&nbsp;s</a> · <a href="https://beedy.app">See Beedy live</a> · <a class="pd-only" href="../../">Back to all work</a><a class="pm-only" href="../../pm/">Back to all work</a></p>
     </div></div>
   </section>
 </main>

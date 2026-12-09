@@ -199,3 +199,14 @@ body:target .pm-only { display: inline; }
 body:target .pd-only { display: none; }
 .body > h3:first-child { margin-top: 0; }
 .cs .shot a img { border: 0; border-radius: 0; box-shadow: none; }
+
+/* Gabarit d'étude : avant/après en tête, tableau de règles, ligne « écarté » */
+.facts.ba { margin-top: 1.75rem; }
+@media (min-width: 48rem) { .facts.ba { grid-template-columns: repeat(2, 1fr); } }
+.facts.ba dd { font-size: 1.1rem; font-weight: 600; line-height: 1.35; color: var(--navy); }
+.facts.ba + .facts { margin-top: 1rem; }
+.rules { width: 100%; margin: 1rem 0 0; border-collapse: collapse; font-size: 0.95rem; }
+.rules th, .rules td { padding: 0.6rem 0.75rem 0.6rem 0; border-bottom: 1px solid var(--line); text-align: left; vertical-align: top; }
+.rules th { font-size: 0.78rem; letter-spacing: 0.12em; text-transform: uppercase; color: var(--muted); }
+.rules td:first-child { white-space: nowrap; font-weight: 600; color: var(--muted); }
+.section.alt .takeaway { background: var(--paper); }

@@ -26,61 +26,74 @@
     <p class="kicker">Beedy · Staged payment and step approval · June to November 2026</p>
     <h1>Paying step by step, on evidence</h1>
     <p class="lead">The client funds one step ahead, approves each step on a checklist with photos, and the company is paid as steps are approved.</p>
+    <dl class="facts ba">
+      <div><dt>Before</dt><dd>The page said "Pay step by step". Checkout charged the whole job up front.</dd></div>
+      <div><dt>After</dt><dd>One step funded ahead. Each step is approved on photos and paid at approval.</dd></div>
+    </dl>
     <dl class="facts">
-        <div><dt>My role</dt><dd>Product design and product calls, terms reviewed with a Florida lawyer.</dd></div>
-        <div><dt>Scope</dt><dd>Checkout, step approval, payouts, lateness and penalties.</dd></div>
-        <div><dt>Status</dt><dd>Live. Last flags opened on November 18 to 20, 2026.</dd></div>
-      </dl>
+      <div><dt>My role</dt><dd>Product design and product calls, terms reviewed with a Florida lawyer.</dd></div>
+      <div><dt>Scope</dt><dd>Checkout, step approval, payouts, lateness and penalties.</dd></div>
+      <div><dt>Status</dt><dd>Live. Last flags opened on November 18 to 20, 2026.</dd></div>
+    </dl>
     <figure class="shot">
-        <a href="../../img/03-step.jpg"><picture><source media="(max-width: 47.99rem)" srcset="../../img/03-step-m.jpg" width="810" height="1280"><img src="../../img/03-step.jpg" width="1600" height="1000" alt="An approved work step: its scope, a checklist, and one photo for each checklist point."></picture></a>
-        <figcaption>An approved step, seen by the homeowner. Demo environment, sample data.</figcaption>
-      </figure>
+      <a href="../../img/03-step.jpg"><picture><source media="(max-width: 47.99rem)" srcset="../../img/03-step-m.jpg" width="810" height="1280"><img src="../../img/03-step.jpg" width="1600" height="1000" alt="An approved work step: its scope, a checklist, and one photo for each checklist point."></picture></a>
+      <figcaption>An approved step, seen by the homeowner. Demo environment, sample data.</figcaption>
+    </figure>
   </div>
 </header>
 
 <main>
   <section class="section">
-    <div class="wrap">
-      <div class="body">
-        <h3>The problem</h3>
-        <ul>
-          <li>The product said "Pay step by step", but checkout charged the whole job up front.</li>
-          <li>"It's done" did not tell the client whether it was done well.</li>
-          <li>A late or cancelled job cost the company nothing, and damage was settled with a free-text amount.</li>
-        </ul>
+    <div class="wrap"><div class="body">
+      <p class="kicker">The problem</p>
+      <h2>The promise and the checkout did not match</h2>
+      <p>The product said "Pay step by step", but checkout charged the whole job up front. "It's done" did not tell the client whether it was done well. And a late or cancelled job cost the company nothing: damage was settled with a free-text amount.</p>
+    </div></div>
+  </section>
 
-        <h3>Constraints</h3>
-        <ul>
-          <li>The card is saved at checkout and charged again for each step. Card fees repeat with every charge, so step payment applies only above a minimum job amount.</li>
-          <li>Under Florida law a late penalty must be a reasonable estimate of the harm. The schedule is modest and capped: one free day, then 2% a day, up to 10%.</li>
-          <li>A step can start only when the previous one is approved and the next one is funded.</li>
-        </ul>
+  <section class="section alt">
+    <div class="wrap"><div class="body">
+      <p class="kicker">Decision 1</p>
+      <h2>Fund one step ahead</h2>
+      <p>Checkout charges the diagnostic and step 1, and each approval funds the next step. A company never starts a step that is not funded. The card is saved at checkout and charged again for each step. Card fees repeat with every charge, so step payment applies only above a minimum job amount.</p>
+      <p>The design went through a counter-review that raised 14 objections, then a second pass, before it shipped.</p>
+      <p class="takeaway"><strong>Ruled out.</strong> Bank transfers and wallets in the first version. Cards only, with one automatic charge attempt per step.</p>
+    </div></div>
+  </section>
 
-        <h3>How it evolved</h3>
-        <ol class="steps">
-          <li><time>June 2026</time>Companies propose work steps in their offer. The first step starts on its own when work starts, on the server.</li>
-          <li><time>October 2026</time>The real change. Checkout charges the diagnostic and step 1, and each approval funds the next step. The design went through a counter-review that raised 14 objections, then a second pass, and shipped in six pull requests.</li>
-          <li><time>October to November 2026</time>First rule: approving a step moves no money, and everything is paid out 14 days after the last step. I reversed it in November: each work step is paid out when it is approved, and only the final holdback waits 14 days. It opened in production once the terms were updated.</li>
-          <li><time>November 2026</time>A penalty schedule per step, for lateness and cancellation.</li>
-          <li><time>November 2026</time>Step verification: a checklist per step with one photo per point, an optional AI review of the photos against the step's requirements (both sides must consent), a frozen PDF report for both sides, and a rework path when the client has reservations. A run on the demo environment found five defects, fixed before opening.</li>
-          <li><time>November 2026</time>Lateness, second version. The old clock started when the company clicked "start", so a company that waited three weeks between steps was never late. The clock now starts when the step is ready. A company can ask for up to 3 more days once per step, and 48 hours of client silence counts as yes. The client can waive the penalty when approving.</li>
-        </ol>
+  <section class="section">
+    <div class="wrap"><div class="body">
+      <p class="kicker">Decision 2</p>
+      <h2>Approve on photos, pay at approval</h2>
+      <p>The client approves each step on a checklist, with one photo per point. Both sides get a frozen PDF report, and there is a rework path when the client has reservations. An AI review of the photos is optional, and both sides must consent to it.</p>
+      <p>My first rule moved no money at approval: everything was paid out 14 days after the last step. I reversed it in November. Each work step is paid out when it is approved, and only the final holdback waits 14 days.</p>
+      <p class="takeaway"><strong>Ruled out.</strong> One payout 14 days after the last step. It was my own first rule.</p>
+    </div></div>
+  </section>
 
-        <h3>What I ruled out</h3>
-        <ul class="out">
-          <li><strong>One payout 14 days after the last step.</strong> Replaced by a payout at each approval.</li>
-          <li><strong>Starting the first step from the browser.</strong> It could race with the server and cost a second round trip.</li>
-          <li><strong>Bank transfers and wallets in the first version.</strong> Cards only, one automatic charge attempt per step.</li>
-        </ul>
+  <section class="section alt">
+    <div class="wrap"><div class="body">
+      <p class="kicker">Decision 3</p>
+      <h2>Start the late clock when the step is ready</h2>
+      <p>The first clock started when the company clicked "start", so a company that waited three weeks between steps was never late. The clock now starts when the step is ready. The schedule is modest and capped: one free day, then 2% a day, up to 10%. Under Florida law a late penalty must be a reasonable estimate of the harm.</p>
+      <p>A company can ask for up to 3 more days once per step, and 48 hours of client silence counts as yes. The client can waive the penalty when approving.</p>
+      <p class="takeaway"><strong>Ruled out.</strong> A clock that starts on the company's own click, and damage settled with a free-text amount.</p>
+    </div></div>
+  </section>
 
-        <h3>Outcome</h3>
-        <p>Live in production. Each approved step produces a PDF report sent to both parties, and a company never starts a step that is not funded. Too new for usage figures.</p>
-
-        <h3>What I learned</h3>
-        <p>Check what starts the clock. The first lateness rule counted from the company's own click on "start", so a company that waited three weeks between steps was never late. The clock now starts when the step is ready.</p>
-        <p class="video"><a href="https://youtu.be/-7ao24kmiCw">Watch a contractor pay subs step by step, 85&nbsp;s</a> · <a class="pd-only" href="../../">Back to all work</a><a class="pm-only" href="../../pm/">Back to all work</a></p>
-      </div>
-    </div>
+  <section class="section">
+    <div class="wrap"><div class="body">
+      <p class="kicker">Outcome</p>
+      <h2>Live since November 2026</h2>
+      <p>Each approved step produces a PDF report sent to both parties. A run on the demo environment found five defects, fixed before opening. It is too new for usage figures, so I don't show any.</p>
+      <h3>What I will measure</h3>
+      <ul>
+        <li>How long a step waits between "ready" and "approved".</li>
+        <li>How many steps come back for rework.</li>
+        <li>How often a late penalty applies, and how often the client waives it.</li>
+      </ul>
+      <p class="video"><a href="https://youtu.be/-7ao24kmiCw">Watch a contractor pay subs step by step, 85&nbsp;s</a> · <a class="pd-only" href="../../">Back to all work</a><a class="pm-only" href="../../pm/">Back to all work</a></p>
+    </div></div>
   </section>
 </main>
 
