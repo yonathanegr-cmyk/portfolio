@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>How I ship with AI agents · Yonathan Goldschmidt</title>
+<meta name="description" content="How one designer ships a production product with AI coding agents: briefs, pull requests and the checks that guard them.">
+<meta name="theme-color" content="#172d44">
+<link rel="canonical" href="https://yonathanegr-cmyk.github.io/portfolio/case/agents/">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://yonathanegr-cmyk.github.io/portfolio/case/agents/">
+<meta property="og:title" content="How I ship with AI agents">
+<meta property="og:description" content="How one designer ships a production product with AI coding agents: briefs, pull requests and the checks that guard them.">
+<meta property="og:image" content="https://yonathanegr-cmyk.github.io/portfolio/img/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap">
+<link rel="stylesheet" href="../../site.css">
+</head>
+<body class="cs" id="pm">
+
+<header class="hero">
+  <div class="wrap">
+    <p class="back"><a class="pd-only" href="../../">Yonathan Goldschmidt</a><a class="pm-only" href="../../pm/">Yonathan Goldschmidt</a> / Process</p>
+    <p class="kicker">Beedy · Process · 2026</p>
+    <h1>How I ship with AI agents</h1>
+    <p class="lead">Beedy has no engineering team. I write the brief, AI coding agents (Claude Code, Codex) write the code as pull requests, and nothing reaches production unless the checks pass.</p>
+  </div>
+</header>
+
+<main>
+  <section class="section">
+    <div class="wrap">
+      <div class="body">
+        <ul>
+          <li><strong>2,917 merged pull requests</strong> in 2026. The main branch is protected: type checks, lint, more than 13,000 unit tests and integration tests on a real PostgreSQL database run on every one.</li>
+          <li><strong>17 custom checks.</strong> When a mistake compiles and passes the tests, I turn it into a rule that fails the build. One stops the AI-written project summary from being saved before the client's address is stripped out. Another stops a paid payment from leaving the "paid" state outside three approved refund paths.</li>
+          <li><strong>The design system is tested too.</strong> A test fails if a color copied by hand drifts from its token, and another flags a CSS class used in the markup that has no style behind it.</li>
+          <li><strong>Reviews by separate agents.</strong> On the request flow audit, every finding was re-checked by another agent before anything was fixed. The verifier lowered 25 of 57 severities.</li>
+          <li><strong>Real screens.</strong> The 8 demo videos are recorded from the product itself, not from mockups.</li>
+        </ul>
+        <p class="video"><a href="https://www.youtube.com/playlist?list=PLJ3RMMdpBX48">Watch the 8 demo videos</a> · <a class="pd-only" href="../../">Back to all work</a><a class="pm-only" href="../../pm/">Back to all work</a></p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <h2>Yonathan Goldschmidt</h2>
+    <ul>
+      <li><a href="mailto:yonathan.egr@gmail.com">yonathan.egr@gmail.com</a></li>
+      <li><a href="https://www.linkedin.com/in/yonathan-g-806021127">LinkedIn</a></li>
+      <li class="pd-only"><a href="../../Yonathan-Goldschmidt-CV.pdf">CV (PDF)</a></li>
+      <li class="pm-only"><a href="../../pm/Yonathan-Goldschmidt-CV-Product-Manager.pdf">CV (PDF)</a></li>
+    </ul>
+  </div>
+</footer>
+</body>
+</html>

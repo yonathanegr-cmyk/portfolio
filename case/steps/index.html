@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Paying step by step, on evidence · Yonathan Goldschmidt</title>
+<meta name="description" content="Case study: paying for construction work step by step, each step approved on a checklist with photos.">
+<meta name="theme-color" content="#172d44">
+<link rel="canonical" href="https://yonathanegr-cmyk.github.io/portfolio/case/steps/">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://yonathanegr-cmyk.github.io/portfolio/case/steps/">
+<meta property="og:title" content="Paying step by step, on evidence">
+<meta property="og:description" content="Case study: paying for construction work step by step, each step approved on a checklist with photos.">
+<meta property="og:image" content="https://yonathanegr-cmyk.github.io/portfolio/img/03-step.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap">
+<link rel="stylesheet" href="../../site.css">
+</head>
+<body class="cs" id="pm">
+
+<header class="hero">
+  <div class="wrap">
+    <p class="back"><a class="pd-only" href="../../">Yonathan Goldschmidt</a><a class="pm-only" href="../../pm/">Yonathan Goldschmidt</a> / Case study</p>
+    <p class="kicker">Beedy · Staged payment and step approval · June to November 2026</p>
+    <h1>Paying step by step, on evidence</h1>
+    <p class="lead">The client funds one step ahead, approves each step on a checklist with photos, and the company is paid as steps are approved.</p>
+    <dl class="facts">
+        <div><dt>My role</dt><dd>Product design and product calls, terms reviewed with a Florida lawyer.</dd></div>
+        <div><dt>Scope</dt><dd>Checkout, step approval, payouts, lateness and penalties.</dd></div>
+        <div><dt>Status</dt><dd>Live. Last flags opened on November 18 to 20, 2026.</dd></div>
+      </dl>
+    <figure class="shot">
+        <a href="../../img/03-step.jpg"><picture><source media="(max-width: 47.99rem)" srcset="../../img/03-step-m.jpg" width="810" height="1280"><img src="../../img/03-step.jpg" width="1600" height="1000" alt="An approved work step: its scope, a checklist, and one photo for each checklist point."></picture></a>
+        <figcaption>An approved step, seen by the homeowner. Demo environment, sample data.</figcaption>
+      </figure>
+  </div>
+</header>
+
+<main>
+  <section class="section">
+    <div class="wrap">
+      <div class="body">
+        <h3>The problem</h3>
+        <ul>
+          <li>The product said "Pay step by step", but checkout charged the whole job up front.</li>
+          <li>"It's done" did not tell the client whether it was done well.</li>
+          <li>A late or cancelled job cost the company nothing, and damage was settled with a free-text amount.</li>
+        </ul>
+
+        <h3>Constraints</h3>
+        <ul>
+          <li>The card is saved at checkout and charged again for each step. Card fees repeat with every charge, so step payment applies only above a minimum job amount.</li>
+          <li>Under Florida law a late penalty must be a reasonable estimate of the harm. The schedule is modest and capped: one free day, then 2% a day, up to 10%.</li>
+          <li>A step can start only when the previous one is approved and the next one is funded.</li>
+        </ul>
+
+        <h3>How it evolved</h3>
+        <ol class="steps">
+          <li><time>June 2026</time>Companies propose work steps in their offer. The first step starts on its own when work starts, on the server.</li>
+          <li><time>October 2026</time>The real change. Checkout charges the diagnostic and step 1, and each approval funds the next step. The design went through a counter-review that raised 14 objections, then a second pass, and shipped in six pull requests.</li>
+          <li><time>October to November 2026</time>First rule: approving a step moves no money, and everything is paid out 14 days after the last step. I reversed it in November: each work step is paid out when it is approved, and only the final holdback waits 14 days. It opened in production once the terms were updated.</li>
+          <li><time>November 2026</time>A penalty schedule per step, for lateness and cancellation.</li>
+          <li><time>November 2026</time>Step verification: a checklist per step with one photo per point, an optional AI review of the photos against the step's requirements (both sides must consent), a frozen PDF report for both sides, and a rework path when the client has reservations. A run on the demo environment found five defects, fixed before opening.</li>
+          <li><time>November 2026</time>Lateness, second version. The old clock started when the company clicked "start", so a company that waited three weeks between steps was never late. The clock now starts when the step is ready. A company can ask for up to 3 more days once per step, and 48 hours of client silence counts as yes. The client can waive the penalty when approving.</li>
+        </ol>
+
+        <h3>What I ruled out</h3>
+        <ul class="out">
+          <li><strong>One payout 14 days after the last step.</strong> Replaced by a payout at each approval.</li>
+          <li><strong>Starting the first step from the browser.</strong> It could race with the server and cost a second round trip.</li>
+          <li><strong>Bank transfers and wallets in the first version.</strong> Cards only, one automatic charge attempt per step.</li>
+        </ul>
+
+        <h3>Outcome</h3>
+        <p>Live in production. Each approved step produces a PDF report sent to both parties, and a company never starts a step that is not funded. Too new for usage figures.</p>
+
+        <h3>What I learned</h3>
+        <p>Check what starts the clock. The first lateness rule counted from the company's own click on "start", so a company that waited three weeks between steps was never late. The clock now starts when the step is ready.</p>
+        <p class="video"><a href="https://youtu.be/-7ao24kmiCw">Watch a contractor pay subs step by step, 85&nbsp;s</a> · <a class="pd-only" href="../../">Back to all work</a><a class="pm-only" href="../../pm/">Back to all work</a></p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <h2>Yonathan Goldschmidt</h2>
+    <ul>
+      <li><a href="mailto:yonathan.egr@gmail.com">yonathan.egr@gmail.com</a></li>
+      <li><a href="https://www.linkedin.com/in/yonathan-g-806021127">LinkedIn</a></li>
+      <li class="pd-only"><a href="../../Yonathan-Goldschmidt-CV.pdf">CV (PDF)</a></li>
+      <li class="pm-only"><a href="../../pm/Yonathan-Goldschmidt-CV-Product-Manager.pdf">CV (PDF)</a></li>
+    </ul>
+  </div>
+</footer>
+</body>
+</html>
