@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Comparing offers on the same rows · Yonathan Goldschmidt</title>
+<meta name="description" content="Case study: comparing up to three contractor offers on the same rows, with the total the client will pay.">
+<meta name="theme-color" content="#172d44">
+<link rel="canonical" href="https://yonathanegr-cmyk.github.io/portfolio/case/compare/">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://yonathanegr-cmyk.github.io/portfolio/case/compare/">
+<meta property="og:title" content="Comparing offers on the same rows">
+<meta property="og:description" content="Case study: comparing up to three contractor offers on the same rows, with the total the client will pay.">
+<meta property="og:image" content="https://yonathanegr-cmyk.github.io/portfolio/img/02-compare.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap">
+<link rel="stylesheet" href="../../site.css">
+</head>
+<body class="cs" id="pm">
+
+<header class="hero">
+  <div class="wrap">
+    <p class="back"><a class="pd-only" href="../../">Yonathan Goldschmidt</a><a class="pm-only" href="../../pm/">Yonathan Goldschmidt</a> / Case study</p>
+    <p class="kicker">Beedy · Offer comparison · June to November 2026</p>
+    <h1>Comparing offers on the same rows</h1>
+    <p class="lead">Up to three offers side by side, with the total the client will actually pay, before they choose.</p>
+    <dl class="facts">
+        <div><dt>My role</dt><dd>Product design and product calls. Mockup reviewed before any code.</dd></div>
+        <div><dt>Scope</dt><dd>Offer list, comparison table, fees shown to the client.</dd></div>
+        <div><dt>Status</dt><dd>Live since October 2026, four fixes after launch.</dd></div>
+      </dl>
+    <figure class="shot pan">
+        <a href="../../img/02-compare.jpg"><picture><source media="(max-width: 47.99rem)" srcset="../../img/02-compare-m.jpg" width="1720" height="1300"><img src="../../img/02-compare.jpg" width="1600" height="1000" alt="Comparison table of three offers: service amount, Beedy fee, match fee, total with fees and taxes, availability, duration, reviews, distance and what the quote includes."></picture></a>
+        <figcaption><span class="m-only">Swipe sideways to see the three offers. </span>The comparison, opened from the offer list. Demo environment, sample data.</figcaption>
+      </figure>
+  </div>
+</header>
+
+<main>
+  <section class="section">
+    <div class="wrap">
+      <div class="body">
+        <h3>The problem</h3>
+        <p>Offers arrived as a list of cards, and the cards gave weak or wrong signals:</p>
+        <ul>
+          <li>A company that sent several offers showed up as several cards.</li>
+          <li>A "Best value" pill appeared on every card when prices tied.</li>
+          <li>"Fastest" and "Cheapest" badges showed hard-coded values, even with no offers at all.</li>
+          <li>The price on a card was the company's price. Fees came later, at checkout.</li>
+        </ul>
+
+        <h3>Constraints</h3>
+        <ul>
+          <li>Every total comes from the server. The screen never computes its own amount.</li>
+          <li>Fees depend on how the company was found: one that Beedy matched carries a match fee, one the client brought does not.</li>
+          <li>Prices are compared only when the offers use the same currency.</li>
+          <li>It has to work on a 376&nbsp;px phone and in right-to-left languages.</li>
+        </ul>
+
+        <h3>How it evolved</h3>
+        <ol class="steps">
+          <li><time>June 2026</time>One card per company, with tabs for its offers. I removed the "Best value" pill.</li>
+          <li><time>August 2026</time>Removed the fake "Fastest" and "Cheapest" values.</li>
+          <li><time>October 2026</time>I asked to see mockups before any integration. The comparison was specified as fixed rows: total, service, fees, taxes, schedule, duration, reviews, distance, what is included and what to clarify. Validated and built the same day.</li>
+          <li><time>October 2026</time>A parity review against the mockup found the built table showing service prices only. Fixed to the full server totals the same day.</li>
+          <li><time>October 2026</time>New companies showed "(0)" completed jobs, a zero the data did not support. The count now appears only from one job up.</li>
+          <li><time>November 2026</time>Added the match-fee row when the fee model changed, and hid the tax row when no quote carries tax.</li>
+        </ol>
+
+        <h3>Trade-off on mobile</h3>
+        <p>On a phone the table keeps its columns and scrolls sideways inside its own window, 342&nbsp;px wide on a 376&nbsp;px screen. It does not turn back into stacked cards.</p>
+
+        <h3>What I ruled out</h3>
+        <ul class="out">
+          <li><strong>Badges that rank offers for the client</strong> ("Best value", "Cheapest", "Fastest"). They were wrong on ties and when data was missing.</li>
+        </ul>
+
+        <h3>Outcome</h3>
+        <p>Live since October 2026. The client shortlists two or three offers, reads them on the same rows with fees included, then books. 92 tests across 16 files cover the offer list, map, comparison and offer detail.</p>
+
+        <h3>What I learned</h3>
+        <p>Show only what the data supports. The ranking badges were wrong on ties and when data was missing, and "(0)" completed jobs was a zero the data did not support. Both are gone.</p>
+        <p class="video"><a href="https://youtu.be/icHGkOKjvtI">Watch a homeowner compare offers, 60&nbsp;s</a> · <a class="pd-only" href="../../">Back to all work</a><a class="pm-only" href="../../pm/">Back to all work</a></p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <h2>Yonathan Goldschmidt</h2>
+    <ul>
+      <li><a href="mailto:yonathan.egr@gmail.com">yonathan.egr@gmail.com</a></li>
+      <li><a href="https://www.linkedin.com/in/yonathan-g-806021127">LinkedIn</a></li>
+      <li class="pd-only"><a href="../../Yonathan-Goldschmidt-CV.pdf">CV (PDF)</a></li>
+      <li class="pm-only"><a href="../../pm/Yonathan-Goldschmidt-CV-Product-Manager.pdf">CV (PDF)</a></li>
+    </ul>
+  </div>
+</footer>
+</body>
+</html>
