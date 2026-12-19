@@ -25,7 +25,6 @@
     <p class="back"><a class="pd-only" href="../../">Yonathan Goldschmidt</a><a class="pm-only" href="../../pm/">Yonathan Goldschmidt</a> / Case study</p>
     <p class="kicker">Beedy · Offer comparison · June to November 2026</p>
     <h1>Comparing offers on the same rows</h1>
-    <p class="lead">Up to three offers side by side, with the total the client will actually pay, before they choose.</p>
     <dl class="facts ba">
       <div><dt>Before</dt><dd>A list of cards with the company's price. Fees came later, at checkout.</dd></div>
       <div><dt>After</dt><dd>Up to three offers on the same rows, with the fees in every total.</dd></div>
@@ -44,52 +43,45 @@
 
 <main>
   <section class="section">
-    <div class="wrap"><div class="body">
-      <p class="kicker">The problem</p>
-      <h2>Cards that could not be compared</h2>
-      <p>Offers arrived as a list of cards, and the cards gave weak or wrong signals. A company that sent several offers showed up as several cards. A "Best value" pill appeared on every card when prices tied. And the price on a card was the company's price: fees came later, at checkout.</p>
-    </div></div>
+    <div class="wrap">
+      <div class="body">
+        <p class="kicker">The problem</p>
+        <h2>Cards that could not be compared</h2>
+        <p>A company that sent several offers showed up as several cards, and a "Best value" pill appeared on every card when prices tied.</p>
+      </div>
+      <ol class="decisions">
+        <li>
+          <p class="kicker">Decision 1</p>
+          <h3>The same rows for every offer</h3>
+          <p>Fixed rows, from the total to what the quote includes. On a phone the table keeps its columns and scrolls sideways.</p>
+          <p class="out"><strong>Ruled out.</strong> Stacked cards on a phone.</p>
+        </li>
+        <li>
+          <p class="kicker">Decision 2</p>
+          <h3>The total the client pays</h3>
+          <p>Every total comes from the server, fees included. The screen never computes its own amount.</p>
+          <p class="out"><strong>Ruled out.</strong> The company's price alone, with fees added at checkout.</p>
+        </li>
+        <li>
+          <p class="kicker">Decision 3</p>
+          <h3>Only what the data supports</h3>
+          <p>No "(0) jobs" on a new company, no tax row when no quote has tax.</p>
+          <p class="out"><strong>Ruled out.</strong> "Best value" badges: wrong on ties and when data was missing.</p>
+        </li>
+      </ol>
+    </div>
   </section>
 
   <section class="section alt">
-    <div class="wrap"><div class="body">
-      <p class="kicker">Decision 1</p>
-      <h2>The same rows for every offer</h2>
-      <p>I asked to see mockups before any code. The comparison was specified as fixed rows: total, service, fees, taxes, schedule, duration, reviews, distance, what is included and what to clarify. The client picks two or three offers and reads them line by line.</p>
-      <p>On a phone the table keeps its columns and scrolls sideways inside its own window, 342&nbsp;px wide on a 376&nbsp;px screen.</p>
-      <p class="takeaway"><strong>Ruled out.</strong> Turning the table back into stacked cards on a phone. Cards are what made the offers hard to compare.</p>
-    </div></div>
-  </section>
-
-  <section class="section">
-    <div class="wrap"><div class="body">
-      <p class="kicker">Decision 2</p>
-      <h2>The total the client pays, from the server</h2>
-      <p>Every total comes from the server. The screen never computes its own amount. Fees depend on how the company was found: one that Beedy matched carries a match fee, one the client brought does not.</p>
-      <p>A parity review against the mockup found the built table showing service prices only. It was fixed to the full server totals the same day.</p>
-      <p class="takeaway"><strong>Ruled out.</strong> Showing the company's price and adding the fees at checkout, as the cards did.</p>
-    </div></div>
-  </section>
-
-  <section class="section alt">
-    <div class="wrap"><div class="body">
-      <p class="kicker">Decision 3</p>
-      <h2>Show only what the data supports</h2>
-      <p>New companies showed "(0)" completed jobs, a zero the data did not support. The count now appears only from one job up. The tax row is hidden when no quote carries tax, and prices are compared only when the offers use the same currency.</p>
-      <p class="takeaway"><strong>Ruled out.</strong> Badges that rank offers for the client ("Best value", "Cheapest", "Fastest"). They were wrong on ties and when data was missing.</p>
-    </div></div>
-  </section>
-
-  <section class="section">
     <div class="wrap"><div class="body">
       <p class="kicker">Outcome</p>
       <h2>Live since October 2026</h2>
-      <p>The client shortlists two or three offers, reads them on the same rows with fees included, then books. 92 tests across 16 files cover the offer list, map, comparison and offer detail. It is too new for usage figures, so I don't show any.</p>
+      <p>Too new for usage figures, so I don't show any.</p>
       <h3>What I will measure</h3>
       <ul>
-        <li>How many clients open the comparison before they book.</li>
-        <li>Whether they book the lowest total, or choose on the date, the reviews or the distance.</li>
-        <li>How often a client still writes to a company to ask what its price includes.</li>
+        <li>Clients who open the comparison before they book.</li>
+        <li>Bookings that go to the lowest total.</li>
+        <li>Questions sent to a company after comparing.</li>
       </ul>
       <p class="video"><a href="https://youtu.be/icHGkOKjvtI">Watch a homeowner compare offers, 60&nbsp;s</a> · <a class="pd-only" href="../../">Back to all work</a><a class="pm-only" href="../../pm/">Back to all work</a></p>
     </div></div>

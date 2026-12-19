@@ -25,7 +25,6 @@
     <p class="back"><a class="pd-only" href="../../">Yonathan Goldschmidt</a><a class="pm-only" href="../../pm/">Yonathan Goldschmidt</a> / Case study</p>
     <p class="kicker">Beedy · Staged payment and step approval · June to November 2026</p>
     <h1>Paying step by step, on evidence</h1>
-    <p class="lead">The client funds one step ahead, approves each step on a checklist with photos, and the company is paid as steps are approved.</p>
     <dl class="facts ba">
       <div><dt>Before</dt><dd>The page said "Pay step by step". Checkout charged the whole job up front.</dd></div>
       <div><dt>After</dt><dd>One step funded ahead. Each step is approved on photos and paid at approval.</dd></div>
@@ -44,53 +43,45 @@
 
 <main>
   <section class="section">
-    <div class="wrap"><div class="body">
-      <p class="kicker">The problem</p>
-      <h2>The promise and the checkout did not match</h2>
-      <p>The product said "Pay step by step", but checkout charged the whole job up front. "It's done" did not tell the client whether it was done well. And a late or cancelled job cost the company nothing: damage was settled with a free-text amount.</p>
-    </div></div>
+    <div class="wrap">
+      <div class="body">
+        <p class="kicker">The problem</p>
+        <h2>The promise and the checkout did not match</h2>
+        <p>Checkout charged the whole job up front, "It's done" did not prove the work was done well, and a late job cost the company nothing.</p>
+      </div>
+      <ol class="decisions">
+        <li>
+          <p class="kicker">Decision 1</p>
+          <h3>Fund one step ahead</h3>
+          <p>Checkout charges the diagnostic and step 1. Each approval funds the next step, and a company never starts a step that is not funded.</p>
+          <p class="out"><strong>Ruled out.</strong> Bank transfers and wallets in the first version. Cards only.</p>
+        </li>
+        <li>
+          <p class="kicker">Decision 2</p>
+          <h3>Approve on photos, pay at approval</h3>
+          <p>A checklist per step, one photo per point, and a PDF report for both sides. Each work step is paid out when it is approved.</p>
+          <p class="out"><strong>Ruled out.</strong> One payout 14 days after the last step, my own first rule.</p>
+        </li>
+        <li>
+          <p class="kicker">Decision 3</p>
+          <h3>Start the late clock when the step is ready</h3>
+          <p>A company that waits three weeks between steps is now late. The penalty is capped: one free day, then 2% a day, up to 10%.</p>
+          <p class="out"><strong>Ruled out.</strong> A clock started by the company's own click on "start".</p>
+        </li>
+      </ol>
+    </div>
   </section>
 
   <section class="section alt">
-    <div class="wrap"><div class="body">
-      <p class="kicker">Decision 1</p>
-      <h2>Fund one step ahead</h2>
-      <p>Checkout charges the diagnostic and step 1, and each approval funds the next step. A company never starts a step that is not funded. The card is saved at checkout and charged again for each step. Card fees repeat with every charge, so step payment applies only above a minimum job amount.</p>
-      <p>The design went through a counter-review that raised 14 objections, then a second pass, before it shipped.</p>
-      <p class="takeaway"><strong>Ruled out.</strong> Bank transfers and wallets in the first version. Cards only, with one automatic charge attempt per step.</p>
-    </div></div>
-  </section>
-
-  <section class="section">
-    <div class="wrap"><div class="body">
-      <p class="kicker">Decision 2</p>
-      <h2>Approve on photos, pay at approval</h2>
-      <p>The client approves each step on a checklist, with one photo per point. Both sides get a frozen PDF report, and there is a rework path when the client has reservations. An AI review of the photos is optional, and both sides must consent to it.</p>
-      <p>My first rule moved no money at approval: everything was paid out 14 days after the last step. I reversed it in November. Each work step is paid out when it is approved, and only the final holdback waits 14 days.</p>
-      <p class="takeaway"><strong>Ruled out.</strong> One payout 14 days after the last step. It was my own first rule.</p>
-    </div></div>
-  </section>
-
-  <section class="section alt">
-    <div class="wrap"><div class="body">
-      <p class="kicker">Decision 3</p>
-      <h2>Start the late clock when the step is ready</h2>
-      <p>The first clock started when the company clicked "start", so a company that waited three weeks between steps was never late. The clock now starts when the step is ready. The schedule is modest and capped: one free day, then 2% a day, up to 10%. Under Florida law a late penalty must be a reasonable estimate of the harm.</p>
-      <p>A company can ask for up to 3 more days once per step, and 48 hours of client silence counts as yes. The client can waive the penalty when approving.</p>
-      <p class="takeaway"><strong>Ruled out.</strong> A clock that starts on the company's own click, and damage settled with a free-text amount.</p>
-    </div></div>
-  </section>
-
-  <section class="section">
     <div class="wrap"><div class="body">
       <p class="kicker">Outcome</p>
       <h2>Live since November 2026</h2>
-      <p>Each approved step produces a PDF report sent to both parties. A run on the demo environment found five defects, fixed before opening. It is too new for usage figures, so I don't show any.</p>
+      <p>Too new for usage figures, so I don't show any.</p>
       <h3>What I will measure</h3>
       <ul>
-        <li>How long a step waits between "ready" and "approved".</li>
-        <li>How many steps come back for rework.</li>
-        <li>How often a late penalty applies, and how often the client waives it.</li>
+        <li>Time between "ready" and "approved".</li>
+        <li>Steps sent back for rework.</li>
+        <li>Late penalties applied, and waived by the client.</li>
       </ul>
       <p class="video"><a href="https://youtu.be/-7ao24kmiCw">Watch a contractor pay subs step by step, 85&nbsp;s</a> · <a class="pd-only" href="../../">Back to all work</a><a class="pm-only" href="../../pm/">Back to all work</a></p>
     </div></div>
