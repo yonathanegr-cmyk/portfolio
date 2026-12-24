@@ -50,7 +50,8 @@ p a:not(.btn):hover, h2 a:hover, .end .big:hover { text-decoration: underline; t
 
 /* ---------- accueils ---------- */
 .lead { position: relative; overflow: hidden; }
-.ribbon { position: absolute; top: 0; right: 0; width: 100%; min-width: 900px; max-width: 1680px; height: auto; pointer-events: none; }
+/* trame de points : image fixe ici, animée par dots.js quand le navigateur le permet */
+.dots { position: absolute; top: 0; right: 0; width: 100%; min-width: 900px; max-width: 1440px; aspect-ratio: 2; background: url(img/home/dots.webp) 0 0 / 100% 100%; pointer-events: none; }
 .hero { position: relative; display: grid; grid-template-columns: minmax(0, 1fr) clamp(220px, 21vw, 300px); gap: clamp(24px, 3.3vw, 48px); align-items: center;
   padding: clamp(48px, 7.2vw, 104px) clamp(16px, 6.1vw, 88px) clamp(64px, 7.8vw, 112px) clamp(16px, 7.2vw, 104px); }
 .hero h1 { max-width: 40rem; }
@@ -245,7 +246,7 @@ table.flow { width: 100%; border-collapse: collapse; font-variant-numeric: tabul
   .top nav { display: none; }
   .top .w { gap: .75rem; height: 4rem; padding-inline: 0; }
   .me { font-size: 1rem; }
-  .ribbon { top: -30px; right: -230px; width: 720px; min-width: 0; }
+  .dots { top: -40px; right: -60px; width: 560px; min-width: 0; }
   .hero { grid-template-columns: 1fr; gap: 40px; padding: 48px 16px 64px; }
   .photo { width: 220px; }
   .bento { margin-top: 32px; }
