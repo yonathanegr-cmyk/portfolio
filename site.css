@@ -215,3 +215,15 @@ body:target .pd-only { display: none; }
 .decisions h3 { margin: 0.3rem 0 0; font-size: 1.2rem; line-height: 1.25; letter-spacing: -0.01em; color: var(--navy); }
 .decisions p { margin: 0.5rem 0 0; }
 .decisions .out { font-size: 0.95rem; }
+
+/* Brief d'une page (/pm/brief/) : listes dans les colonnes, tableau des paiements */
+.decisions ul { margin: 0.6rem 0 0; padding-left: 1.1rem; list-style: disc; }
+.decisions ul li { padding: 0; border: 0; }
+.decisions ul li + li { margin-top: 0.45rem; }
+.flow { width: 100%; max-width: 60rem; margin: 1.5rem 0 0; border-collapse: collapse; font-variant-numeric: tabular-nums; }
+.flow caption { padding-bottom: 0.75rem; text-align: left; font-size: 0.9rem; color: var(--muted); }
+.flow th, .flow td { width: 33.33%; padding: 0.7rem 0.75rem 0.7rem 0; border-top: 1px solid var(--line); text-align: left; vertical-align: top; }
+.flow thead th { border-top: 2px solid var(--navy); font-size: 0.85rem; color: var(--muted); }
+.flow tbody th, .flow td { font-weight: 600; color: var(--navy); }
+.flow td span { display: block; font-size: 0.88rem; font-weight: 400; color: var(--muted); }
+.flow td.none { font-weight: 400; color: var(--muted); }
