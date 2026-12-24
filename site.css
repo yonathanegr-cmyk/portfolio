@@ -163,7 +163,7 @@ footer p { margin: 1.25rem 0 0; font-size: 0.88rem; color: #b8c3cf; }
   .hero-shot { grid-template-columns: minmax(0, 3.4fr) minmax(0, 1fr); gap: 1.5rem; }
   .hero-shot .phone { display: block; border-radius: 18px; }
 }
-.cs .section h2 { max-width: 22ch; }
+.cs .section h2 { max-width: 26ch; }
 .phones { display: flex; gap: 1rem; margin: 2rem 0 0; overflow-x: auto; scroll-snap-type: x mandatory; padding-bottom: 0.75rem; }
 .phones figure { flex: 0 0 72%; margin: 0; scroll-snap-align: start; }
 .phones img { border-radius: 16px; }
@@ -181,6 +181,15 @@ footer p { margin: 1.25rem 0 0; font-size: 0.88rem; color: #b8c3cf; }
 .note { margin: 1.25rem 0 0; max-width: var(--measure); font-size: 0.9rem; color: var(--muted); }
 .takeaway { margin-top: 1.5rem !important; padding: 1rem 1.1rem; border-left: 3px solid var(--terra); background: var(--ivory); }
 
+/* Titre à gauche, écrans à droite : sections à deux téléphones */
+@media (min-width: 60rem) {
+  .side { display: grid; grid-template-columns: minmax(0, 1fr) auto; column-gap: 3rem; }
+  .side > .phones, .side > .compare { margin-top: 0; }
+  .side > .phones.two { grid-template-columns: repeat(2, 17rem); }
+  .side > .compare { grid-template-columns: repeat(2, 8rem); width: 35.5rem; }
+  .side > .note, .side > .video { grid-column: 1 / -1; }
+}
+
 /* Cartes de l'accueil */
 .work { padding-top: 2.5rem; padding-bottom: 3rem; }
 .cards { display: grid; gap: 2.25rem 1.5rem; margin: 1.25rem 0 0; padding: 0; list-style: none; }
@@ -189,9 +198,9 @@ footer p { margin: 1.25rem 0 0; font-size: 0.88rem; color: #b8c3cf; }
 .card { display: block; text-decoration: none; color: var(--ink); }
 .card img { width: 100%; aspect-ratio: 16 / 10; object-fit: cover; object-position: top; border: 1px solid var(--line); border-radius: 10px; background: var(--ivory); }
 .card .kicker { margin-top: 0.9rem; }
-.card h3 { margin: 0.25rem 0 0; font-size: 1.3rem; line-height: 1.2; letter-spacing: -0.01em; color: var(--navy); }
+.card h2 { margin: 0.25rem 0 0; font-size: 1.3rem; line-height: 1.2; letter-spacing: -0.01em; color: var(--navy); }
 .card p:last-child { margin: 0.35rem 0 0; color: var(--muted); }
-.card:hover h3 { text-decoration: underline; text-underline-offset: 0.18em; }
+.card:hover h2 { text-decoration: underline; text-underline-offset: 0.18em; }
 
 /* Pages d'étude partagées par les deux accueils : ouverte depuis /pm/ (lien en #pm, <body id="pm">),
    une étude renvoie vers /pm/ et vers le CV product manager. */

@@ -3,102 +3,78 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>How I ship with AI agents · Yonathan Goldschmidt</title>
-<meta name="description" content="How one designer ships a production product with AI coding agents, told through one screen: brief, prototype, first build, fix.">
-<meta name="theme-color" content="#172d44">
+<title>How I work with AI agents · Yonathan Goldschmidt</title>
+<meta name="description" content="How one designer ships a live product with AI coding agents, told through one screen: the prototype, the first build, the version that went live.">
+<meta name="theme-color" content="#ffc72c">
 <link rel="canonical" href="https://yonathanegr-cmyk.github.io/portfolio/case/agents/">
 <meta property="og:type" content="article">
 <meta property="og:url" content="https://yonathanegr-cmyk.github.io/portfolio/case/agents/">
-<meta property="og:title" content="How I ship with AI agents">
-<meta property="og:description" content="How one designer ships a production product with AI coding agents, told through one screen: brief, prototype, first build, fix.">
+<meta property="og:title" content="How I work with AI agents">
+<meta property="og:description" content="How one designer ships a live product with AI coding agents, told through one screen: the prototype, the first build, the version that went live.">
 <meta property="og:image" content="https://yonathanegr-cmyk.github.io/portfolio/img/og.jpg">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap">
-<link rel="stylesheet" href="../../site.css">
+<link rel="preload" href="../../fonts/barlow-semi-condensed-600.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath fill='%23ffc72c' d='M0 0h32v32H0z'/%3E%3Cpath d='m9 7 7 10 7-10M16 17v9' fill='none' stroke='%2314181d' stroke-width='4'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="../../style.css">
+<script src="../../pm.js" defer></script>
 </head>
-<body class="cs" id="pm">
+<body>
 
-<header class="hero">
-  <div class="wrap">
-    <p class="back"><a class="pd-only" href="../../">Yonathan Goldschmidt</a><a class="pm-only" href="../../pm/">Yonathan Goldschmidt</a> / Process</p>
-    <p class="kicker">Beedy · Process · One screen, October 16, 2026</p>
-    <h1>How I ship with AI agents</h1>
-    <dl class="facts">
-      <div><dt>Me</dt><dd>The brief, the feedback on the prototype and the final call. Beedy has no engineering team.</dd></div>
-      <div><dt>AI agents</dt><dd>Claude Code and Codex write the code, as pull requests.</dd></div>
-      <div><dt>In 2026</dt><dd>3,004 merged pull requests, more than 65,000 unit tests, 17 custom checks.</dd></div>
-    </dl>
-    <figure class="hero-shot">
-      <img src="img/proto.jpg" width="1600" height="1000" alt="Clickable prototype of the offers page: a map of Miami with three priced offers, and a panel listing them with a total of $5,432 for Atlantic Plumbing.">
-      <img class="phone" src="img/proto-m.jpg" width="600" height="1298" alt="The same prototype page on a phone.">
-    </figure>
-    <p class="note">The prototype: clickable, sample data, in French. My messages below are translated from French.</p>
-  </div>
+<header class="w top">
+  <a class="me" href="../../">Yonathan Goldschmidt</a>
+  <nav aria-label="Main">
+    <a href="../../#work">Work</a>
+    <a href="../../#about">About</a>
+    <a href="../../Yonathan-Goldschmidt-CV.pdf">CV</a>
+    <a href="mailto:yonathan.egr@gmail.com">Email</a>
+  </nav>
 </header>
 
 <main>
-  <section class="section">
-    <div class="wrap">
-      <div class="body">
-        <p class="kicker">The example</p>
-        <h2>The offer comparison, from brief to fix</h2>
+  <section class="field beedy study">
+    <div class="w">
+      <div class="open">
+        <h1>How I work with AI agents</h1>
+        <p>Claude Code and Codex write Beedy's code. I say what to build, send back what is wrong and decide what ships.</p>
       </div>
-      <ol class="decisions">
-        <li>
-          <p class="kicker">Step 1</p>
-          <h3>A short brief</h3>
-          <p>I asked for a new ordering flow, in the style of the home page. The agent started to code. I stopped it: "Make the mockups first."</p>
-        </li>
-        <li>
-          <p class="kicker">Step 2</p>
-          <h3>A prototype to click through</h3>
-          <p>Six screens, and six versions in one morning, from my feedback. In the comparison, the total comes first, then the fees and taxes.</p>
-        </li>
-        <li>
-          <p class="kicker">Step 3</p>
-          <h3>A build by agents</h3>
-          <p>I wrote: "Build all of it, exactly like the prototype." The first build passed all five required checks and was merged. It was still wrong.</p>
-        </li>
-      </ol>
-      <div class="phones three">
-        <figure><img src="img/proto-compare-m.jpg" width="600" height="1298" loading="lazy" alt="Prototype comparison on a phone, in French: estimated total 5,432 dollars on the first row, then service, service fee and taxes."><figcaption>Prototype: the total on the first row.</figcaption></figure>
-        <figure><img src="img/first-build-m.jpg" width="600" height="1298" loading="lazy" alt="First build of the comparison: service amount $20,445, then availability, duration and reviews. There is no fee row and no total."><figcaption>First build: no fees, no total. Rebuilt from its commit, sample data.</figcaption></figure>
-        <figure><img src="../compare/img/table-m.jpg" width="600" height="1298" loading="lazy" alt="The comparison today: service amount $20,445, Beedy service fee, match fee, and a total of $21,862.80."><figcaption>Today: the fees and the total are back, below the price.</figcaption></figure>
+      <div class="told">
+        <div>
+          <h2>I asked for this</h2>
+          <p>"Exactly like the mockup." The total comes first.</p>
+          <div class="screen mark" style="--t:18.1%;--h:32.4%"><img src="img/prototype.webp" width="972" height="1154" alt="Prototype of the comparison, in French: the estimated total, 5,432 dollars, is the first row, then the service, the fee and the taxes."></div>
+        </div>
+        <div>
+          <h2>I got this</h2>
+          <p>All five required checks were green. There was no total.</p>
+          <div class="screen"><img src="img/first-build.webp" width="1008" height="1197" alt="First build of the comparison: service amount $20,445, then availability, duration and reviews. No fee and no total."></div>
+        </div>
+        <div>
+          <h2>I sent it back</h2>
+          <p>"Things from the mockup are missing." This one is live.</p>
+          <div class="screen mark" style="--t:52%;--h:11.7%"><img src="img/live.webp" width="1008" height="1197" alt="The live comparison: service amount $20,445, Beedy service fee, match fee, and a total of $21,983.69."></div>
+        </div>
       </div>
     </div>
   </section>
 
-  <section class="section alt">
-    <div class="wrap"><div class="body">
-      <p class="kicker">What went wrong</p>
-      <h2>Every check was green, and the total was missing</h2>
-      <p>I looked at the result and wrote: "Things from the prototype are missing. Check again." The agent compared the two, screen by screen. The fees and the total were gone, and no test had noticed. The fix was merged the same afternoon. Then I sent two other screens back for the same reason.</p>
-      <p><strong>What I learned.</strong> A green check proves that the code runs. It does not prove that the screen is the one I approved.</p>
-    </div></div>
-  </section>
-
-  <section class="section">
-    <div class="wrap"><div class="body">
-      <p class="kicker">The guardrails</p>
-      <h2>Some mistakes get their own check</h2>
-      <p>Some errors can compile and pass every test. Those get a check of their own, and the build fails. One stops the AI-written job summary from being saved before the client's address is removed. Another protects payments already marked as paid.</p>
-      <p class="video"><a href="https://youtu.be/icHGkOKjvtI">Watch a homeowner compare offers, 60&nbsp;s</a> · <a class="pd-only" href="../compare/">Read the comparison study</a><a class="pm-only" href="../compare/#pm">Read the comparison study</a> · <a class="pd-only" href="../../">Back to all work</a><a class="pm-only" href="../../pm/">Back to all work</a></p>
-    </div></div>
+  <section class="w plain split">
+    <h2>Beedy in 2026</h2>
+    <dl class="facts">
+      <dt>3,004</dt><dd>merged pull requests</dd>
+      <dt>65,000</dt><dd>unit tests</dd>
+      <dt>17</dt><dd>checks written for Beedy, on top of the usual ones</dd>
+    </dl>
   </section>
 </main>
 
-<footer>
-  <div class="wrap">
-    <h2>Yonathan Goldschmidt</h2>
-    <ul>
-      <li><a href="mailto:yonathan.egr@gmail.com">yonathan.egr@gmail.com</a></li>
-      <li><a href="https://www.linkedin.com/in/yonathan-g-806021127">LinkedIn</a></li>
-      <li class="pd-only"><a href="../../Yonathan-Goldschmidt-CV.pdf">CV (PDF)</a></li>
-      <li class="pm-only"><a href="../../pm/Yonathan-Goldschmidt-CV-Product-Manager.pdf">CV (PDF)</a></li>
-    </ul>
+<a class="next beedy" href="../compare/"><div class="w"><p>The full study of this screen</p><p class="big">Compare</p></div></a>
+
+<footer class="end">
+  <div class="w">
+    <a class="big" href="mailto:yonathan.egr@gmail.com">yonathan.egr@gmail.com</a>
+    <p><a href="https://www.linkedin.com/in/yonathan-g-806021127">LinkedIn</a>, <a href="../../Yonathan-Goldschmidt-CV.pdf">CV</a>. Screens show sample data.</p>
   </div>
 </footer>
+
 </body>
 </html>

@@ -3,132 +3,99 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Comparing offers on the same rows · Yonathan Goldschmidt</title>
+<title>Three offers, one table, the real total · Yonathan Goldschmidt</title>
 <meta name="description" content="Case study: comparing up to three contractor offers on the same rows, with the total the client will pay.">
-<meta name="theme-color" content="#172d44">
+<meta name="theme-color" content="#ffc72c">
 <link rel="canonical" href="https://yonathanegr-cmyk.github.io/portfolio/case/compare/">
 <meta property="og:type" content="article">
 <meta property="og:url" content="https://yonathanegr-cmyk.github.io/portfolio/case/compare/">
-<meta property="og:title" content="Comparing offers on the same rows">
+<meta property="og:title" content="Three offers, one table, the real total">
 <meta property="og:description" content="Case study: comparing up to three contractor offers on the same rows, with the total the client will pay.">
 <meta property="og:image" content="https://yonathanegr-cmyk.github.io/portfolio/img/02-compare.jpg">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap">
-<link rel="stylesheet" href="../../site.css">
+<link rel="preload" href="../../fonts/barlow-semi-condensed-600.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath fill='%23ffc72c' d='M0 0h32v32H0z'/%3E%3Cpath d='m9 7 7 10 7-10M16 17v9' fill='none' stroke='%2314181d' stroke-width='4'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="../../style.css">
+<script src="../../pm.js" defer></script>
 </head>
-<body class="cs" id="pm">
+<body>
 
-<header class="hero">
-  <div class="wrap">
-    <p class="back"><a class="pd-only" href="../../">Yonathan Goldschmidt</a><a class="pm-only" href="../../pm/">Yonathan Goldschmidt</a> / Case study</p>
-    <p class="kicker">Beedy · Offer comparison · June to November 2026</p>
-    <h1>Comparing offers on the same rows</h1>
-    <dl class="facts ba">
-      <div><dt>Before</dt><dd>A list of cards with the company's price. Fees came later, at checkout.</dd></div>
-      <div><dt>After</dt><dd>Up to three offers on the same rows, with the fees in every total.</dd></div>
-    </dl>
-    <dl class="facts">
-      <div><dt>My role</dt><dd>Product design and product calls. Mockup reviewed before any code.</dd></div>
-      <div><dt>Scope</dt><dd>Offer list, comparison table, fees shown to the client.</dd></div>
-      <div><dt>Status</dt><dd>Live since October 2026, four fixes after launch.</dd></div>
-    </dl>
-    <figure class="shot pan">
-      <a href="../../img/02-compare.jpg"><picture><source media="(max-width: 47.99rem)" srcset="../../img/02-compare-m.jpg" width="1720" height="1300"><img src="../../img/02-compare.jpg" width="1600" height="1000" alt="Comparison table of three offers: service amount, Beedy fee, match fee, total with fees and taxes, availability, duration, reviews, distance and what the quote includes."></picture></a>
-      <figcaption><span class="m-only">Swipe sideways to see the three offers. </span>The comparison, opened from the offer list. Demo environment, sample data.</figcaption>
-    </figure>
-  </div>
+<header class="w top">
+  <a class="me" href="../../">Yonathan Goldschmidt</a>
+  <nav aria-label="Main">
+    <a href="../../#work">Work</a>
+    <a href="../../#about">About</a>
+    <a href="../../Yonathan-Goldschmidt-CV.pdf">CV</a>
+    <a href="mailto:yonathan.egr@gmail.com">Email</a>
+  </nav>
 </header>
 
 <main>
-  <section class="section">
-    <div class="wrap">
-      <div class="body">
-        <p class="kicker">The problem</p>
-        <h2>Cards that could not be compared</h2>
-        <p>In June, a company that sent several offers showed up as several cards, and a "Best value" pill appeared on every card when prices tied.</p>
+  <section class="field beedy study">
+    <div class="w">
+      <nav class="chap" aria-label="Beedy"><a href="../../#work">Beedy</a><a href="../request/">Ask</a><a href="../compare/" aria-current="page">Compare</a><a href="../steps/">Pay</a></nav>
+      <div class="open">
+        <h1>Three offers, one table, the real total</h1>
+        <div>
+          <p>Homeowners used to discover the fees at checkout. Now they see them before they choose.</p>
+          <p>Live since October 2026. I lead the design, <a href="../agents/">AI agents</a> write the code. <a href="https://youtu.be/icHGkOKjvtI">Watch&nbsp;it,&nbsp;60&nbsp;s</a></p>
+        </div>
       </div>
-      <div class="phones two">
-        <figure><img src="img/before-list-m.jpg" width="600" height="1711" loading="lazy" alt="Old offer list on a phone: Sample Trades LLC, Example Builders Co and Demo Pro Services each ask $8,900, and a Best value box names only Sample Trades LLC."><figcaption>October, old list: three offers at $8,900, one named best value.</figcaption></figure>
-        <figure><img src="img/before-fees-m.jpg" width="600" height="1315" loading="lazy" alt="Old checkout: the five steps of the offer, then the payment breakdown: service price $8,400, service fee $504, sales tax $504, total to pay $9,408."><figcaption>Old checkout: an $8,400 offer becomes $9,408.</figcaption></figure>
-      </div>
+      <picture class="screen mark table" style="--t:56.4%;--h:9.1%;--tm:69.4%;--hm:9.8%">
+        <source media="(max-width: 47.99rem)" srcset="img/table-phone.webp" width="1070" height="1450">
+        <img src="img/table.webp" width="2124" height="1272" alt="Comparison of three offers on the same rows: service amount, Beedy service fee, match fee, total including fees and taxes, availability, duration, reviews and distance. Totals: $21,983.69, $25,688 and $28,699.38.">
+      </picture>
     </div>
   </section>
 
-  <section class="section alt">
-    <div class="wrap">
-      <div class="body">
-        <p class="kicker">The decisions</p>
-        <h2>One table, three rules</h2>
-      </div>
-      <ol class="decisions">
-        <li>
-          <p class="kicker">Decision 1</p>
-          <h3>The same rows for every offer</h3>
-          <p>Price, fees, total, dates, reviews and what the quote includes. On a phone the table keeps its columns and scrolls sideways.</p>
-          <p class="out"><strong>Ruled out.</strong> Stacked cards on a phone.</p>
-        </li>
-        <li>
-          <p class="kicker">Decision 2</p>
-          <h3>The total the client pays</h3>
-          <p>Every total comes from the server, fees included. Checkout shows the same total.</p>
-          <p class="out"><strong>Ruled out.</strong> The company's price alone, with fees added at checkout.</p>
-        </li>
-        <li>
-          <p class="kicker">Decision 3</p>
-          <h3>Only what the data supports</h3>
-          <p>No "(0) jobs" on a new company, no tax row when no quote has tax.</p>
-          <p class="out"><strong>Ruled out.</strong> "Best value" badges: wrong on ties and when data was missing.</p>
-        </li>
-      </ol>
-      <div class="phones three">
-        <figure><img src="img/select-m.jpg" width="600" height="1298" loading="lazy" alt="Today's offer list on a phone: three offers received, three selected, the lowest total $21,862.80 and the Compare button active."><figcaption>Pick two or three offers. The lowest total includes the fees.</figcaption></figure>
-        <figure><img src="img/table-m.jpg" width="600" height="1298" loading="lazy" alt="Comparison on a phone: the criteria column and the first offer, Sample Trades LLC, with service amount, fees, total, availability, duration, reviews and distance."><figcaption>The criteria, then the first offer.</figcaption></figure>
-        <figure><img src="img/table-scrolled-m.jpg" width="600" height="1298" loading="lazy" alt="The same comparison scrolled sideways to the third offer, Demo Pro Services, total $28,699.38."><figcaption>The same table, scrolled to the third offer.</figcaption></figure>
-      </div>
+  <section class="w plain jump">
+    <div>
+      <p class="big"><s>$8,400</s></p>
+      <p class="big">$9,408</p>
+      <p class="note">One job in the first version: the price on the offer, then the price at checkout.</p>
+    </div>
+    <div class="screen"><img src="img/old-fees.webp" width="1170" height="740" loading="lazy" alt="First checkout: service price $8,400, service fee $504, sales tax $504, total to pay $9,408."></div>
+  </section>
+
+  <section class="w plain split line">
+    <div>
+      <h2>Best value, on a three-way tie</h2>
+      <p>Every offer was $8,900. The badge still named one company, so it is gone.</p>
+    </div>
+    <div class="two">
+      <figure><div class="screen"><img src="img/old-badge.webp" width="1170" height="1500" loading="lazy" alt="First version of the offer list: a green Best value box names Sample Trades LLC at $8,900, above Sample Trades LLC and Example Builders Co, both at $8,900."></div><figcaption>Before: one winner</figcaption></figure>
+      <figure><div class="screen"><img src="img/pick.webp" width="1170" height="1500" loading="lazy" alt="Today's offer list: the lowest total, $21,983.69, and the first availability, December 25, with three offers selected and a Compare button."></div><figcaption>Now: the lowest total and the first date</figcaption></figure>
     </div>
   </section>
 
-  <section class="section">
-    <div class="wrap">
-      <div class="body">
-        <p class="kicker">Right to left</p>
-        <h2>The same table in Hebrew</h2>
-      </div>
-      <figure class="hero-shot">
-        <picture><source media="(max-width: 47.99rem)" srcset="img/table-he-m.jpg" width="600" height="834"><img src="img/table-he.jpg" width="1600" height="796" loading="lazy" alt="The comparison in Hebrew: the criteria column is on the right, followed by the three offers from right to left."></picture>
-        <img class="phone" src="img/table-he-m.jpg" width="600" height="834" loading="lazy" alt="The Hebrew comparison on a phone.">
-      </figure>
+  <section class="w plain split line">
+    <div>
+      <h2>On a phone, swipe</h2>
+      <p>The rows stay in the same order.</p>
+    </div>
+    <div class="two">
+      <div class="screen"><img src="img/rows.webp" width="1110" height="1423" loading="lazy" alt="The table on a phone: the criteria and the first offer, Sample Trades LLC."></div>
+      <div class="screen"><img src="img/swipe.webp" width="1110" height="1423" loading="lazy" alt="The same table after a swipe: the third offer, Demo Pro Services, on the same rows."></div>
     </div>
   </section>
 
-  <section class="section alt">
-    <div class="wrap"><div class="body">
-      <p class="kicker">Outcome</p>
-      <h2>Live since October 2026</h2>
-      <p>Too new for usage figures, so I don't show any.</p>
-      <h3>What I will measure</h3>
-      <ul>
-        <li>Clients who open the comparison before they book.</li>
-        <li>Bookings that go to the lowest total.</li>
-        <li>Questions sent to a company after comparing.</li>
-      </ul>
-      <p class="video"><a href="https://youtu.be/icHGkOKjvtI">Watch a homeowner compare offers, 60&nbsp;s</a> · <a class="pd-only" href="../../">Back to all work</a><a class="pm-only" href="../../pm/">Back to all work</a></p>
-    </div></div>
+  <section class="w plain line">
+    <h2 class="t">The same table in Hebrew</h2>
+    <picture class="screen">
+      <source media="(max-width: 47.99rem)" srcset="img/hebrew-phone.webp" width="1070" height="1450">
+      <img src="img/hebrew.webp" width="2124" height="1272" loading="lazy" alt="The comparison in Hebrew: the criteria column is on the right, then the three offers from right to left.">
+    </picture>
   </section>
 </main>
 
-<footer>
-  <div class="wrap">
-    <h2>Yonathan Goldschmidt</h2>
-    <ul>
-      <li><a href="mailto:yonathan.egr@gmail.com">yonathan.egr@gmail.com</a></li>
-      <li><a href="https://www.linkedin.com/in/yonathan-g-806021127">LinkedIn</a></li>
-      <li class="pd-only"><a href="../../Yonathan-Goldschmidt-CV.pdf">CV (PDF)</a></li>
-      <li class="pm-only"><a href="../../pm/Yonathan-Goldschmidt-CV-Product-Manager.pdf">CV (PDF)</a></li>
-    </ul>
+<a class="next beedy" href="../steps/"><div class="w"><p>Next</p><p class="big">Pay</p></div></a>
+
+<footer class="end">
+  <div class="w">
+    <a class="big" href="mailto:yonathan.egr@gmail.com">yonathan.egr@gmail.com</a>
+    <p><a href="https://www.linkedin.com/in/yonathan-g-806021127">LinkedIn</a>, <a href="../../Yonathan-Goldschmidt-CV.pdf">CV</a>. Screens show sample data.</p>
   </div>
 </footer>
+
 </body>
 </html>

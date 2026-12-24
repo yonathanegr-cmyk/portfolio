@@ -45,11 +45,11 @@
     <p class="back"><a href="../">Yonathan Goldschmidt</a> / Brief</p>
     <p class="kicker">Beedy · One-page brief · Staged payment</p>
     <h1>Pay for a job one step at a time</h1>
-    <p class="lead">Beedy promised payment in stages, but checkout charged the whole job up front. The fix has to protect both sides: no full payment before the work, and no work before payment.</p>
+    <p class="lead">Beedy promised payment in stages. Checkout charged the whole job up front.</p>
     <dl class="facts">
-      <div><dt>For</dt><dd>US homeowners and the contractors they hire.</dd></div>
-      <div><dt>Status</dt><dd>Live since November 2026. Too new for usage figures.</dd></div>
-      <div><dt>Written</dt><dd>December 2026, after launch, from my decisions of October and November.</dd></div>
+      <div><dt>For</dt><dd>US homeowners and contractors.</dd></div>
+      <div><dt>Status</dt><dd>Live since November 2026.</dd></div>
+      <div><dt>Written</dt><dd>December 2026, after launch.</dd></div>
     </dl>
   </div>
 </header>
@@ -62,26 +62,26 @@
         <li>
           <h3>Goals</h3>
           <ul>
-            <li>The homeowner pays one step ahead, never the whole job.</li>
-            <li>The contractor never starts a step that is not paid for.</li>
-            <li>Every charge is known before the first payment.</li>
+            <li>Pay one step ahead, never the whole job.</li>
+            <li>Never start a step that is not paid for.</li>
+            <li>Show every charge before the first payment.</li>
           </ul>
         </li>
         <li>
           <h3>Not in the first version</h3>
           <ul>
-            <li>Bank transfers and digital wallets. Later charges need a saved card.</li>
-            <li>Jobs without agreed steps. They stay in one payment.</li>
+            <li>Bank transfers and wallets.</li>
+            <li>Jobs without agreed steps.</li>
           </ul>
         </li>
         <li>
           <h3>How I will judge it</h3>
           <ul>
             <li><strong>Success:</strong> jobs that reach the last payout.</li>
-            <li><strong>Speed:</strong> time from "ready" to "approved".</li>
+            <li><strong>Speed:</strong> from "ready" to "approved".</li>
             <li><strong>Guardrail:</strong> later charges that fail.</li>
           </ul>
-          <p>No targets yet. The first finished jobs will set them.</p>
+          <p>Targets after the first finished jobs.</p>
         </li>
       </ul>
     </div>
@@ -91,14 +91,14 @@
     <div class="wrap">
       <h2>Each approval moves the money</h2>
       <table class="flow">
-        <caption>A $24,000 kitchen, plus $1,688 in fees. Demo environment, sample data.</caption>
+        <caption>A $24,000 kitchen, plus $1,688 in fees. Sample data.</caption>
         <thead><tr><th scope="col">When</th><th scope="col">The homeowner pays</th><th scope="col">The contractor receives</th></tr></thead>
         <tbody>
           <tr><th scope="row">Checkout</th><td>$5,565.73<span>Diagnostic and demolition</span></td><td class="none">Nothing</td></tr>
-          <tr><th scope="row">Diagnostic approved</th><td>$9,633.00<span>Cabinets and countertops</span></td><td>$1,200<span>Diagnostic</span></td></tr>
-          <tr><th scope="row">Demolition approved</th><td>$5,351.67<span>Finish</span></td><td>$4,000<span>Demolition</span></td></tr>
-          <tr><th scope="row">Cabinets approved</th><td class="none">Nothing</td><td>$9,000<span>Cabinets and countertops</span></td></tr>
-          <tr><th scope="row">Finish approved</th><td>$5,137.60<span>Last 20%</span></td><td>$5,000<span>Finish</span></td></tr>
+          <tr><th scope="row">Diagnostic approved</th><td>$9,633.00<span>Cabinets and countertops</span></td><td>$1,200</td></tr>
+          <tr><th scope="row">Demolition approved</th><td>$5,351.67<span>Finish</span></td><td>$4,000</td></tr>
+          <tr><th scope="row">Cabinets approved</th><td class="none">Nothing</td><td>$9,000</td></tr>
+          <tr><th scope="row">Finish approved</th><td>$5,137.60<span>Last 20%</span></td><td>$5,000</td></tr>
           <tr><th scope="row">14 days later</th><td class="none">Nothing</td><td>$4,800<span>Last 20%</span></td></tr>
         </tbody>
       </table>
@@ -111,18 +111,18 @@
       <ul class="decisions">
         <li>
           <h3>I changed the payout rule</h3>
-          <p>At first, everything was paid out 14 days after the last step. But a contractor may need to buy materials before that. Since November 19, each approval pays the contractor, and only the last 20% waits 14 days.</p>
+          <p>First, one payout 14 days after the end. But a contractor may need to buy materials. Now each approval pays, and only the last 20% waits.</p>
         </li>
         <li>
           <h3>A later charge can fail</h3>
-          <p>The step stays unpaid, the homeowner is asked to pay it, and the contractor does not start it.</p>
+          <p>The step does not start until it is paid.</p>
         </li>
         <li>
           <h3>We may need to stop</h3>
-          <p>A switch closes the feature for new orders. Jobs already in progress finish under the rule they started with.</p>
+          <p>A switch closes it for new orders. Jobs in progress keep their rule.</p>
         </li>
       </ul>
-      <p class="video"><a href="../../case/steps/#pm">Read the full case study</a> · <a href="../">Back to all work</a></p>
+      <p class="video"><a href="../../case/steps/#pm">See the case study</a> · <a href="../">Back to all work</a></p>
     </div>
   </section>
 </main>
