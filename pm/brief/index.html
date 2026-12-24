@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>One-page brief: paying step by step · Yonathan Goldschmidt</title>
 <meta name="description" content="One-page product brief: paying for construction work step by step. Goals, limits, payment schedule and metrics.">
-<meta name="theme-color" content="#ffc72c">
+<meta name="theme-color" content="#ffffff">
 <link rel="canonical" href="https://yonathanegr-cmyk.github.io/portfolio/pm/brief/">
 <meta property="og:type" content="article">
 <meta property="og:url" content="https://yonathanegr-cmyk.github.io/portfolio/pm/brief/">
@@ -13,38 +13,39 @@
 <meta property="og:description" content="One-page product brief: paying for construction work step by step. Goals, limits, payment schedule and metrics.">
 <meta property="og:image" content="https://yonathanegr-cmyk.github.io/portfolio/img/03-step.jpg">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="preload" href="../../fonts/barlow-semi-condensed-600.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath fill='%23ffc72c' d='M0 0h32v32H0z'/%3E%3Cpath d='m9 7 7 10 7-10M16 17v9' fill='none' stroke='%2314181d' stroke-width='4'/%3E%3C/svg%3E">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath fill='%23533afd' d='M0 0h32v32H0z'/%3E%3Cpath d='m9 7 7 10 7-10M16 17v9' fill='none' stroke='%23fff' stroke-width='4'/%3E%3C/svg%3E">
 <link rel="stylesheet" href="../../style.css">
 <style>
 /* À l'impression, le brief tient sur une feuille A4 */
 @media print {
   @page { size: A4; margin: 11mm; }
   html { font-size: 10.5px; }
-  .w { width: 100%; }
-  .top nav, .next { display: none; }
-  .field, .plain { padding-block: 1.25rem; }
+  .w { width: 100%; padding-inline: 0; border: 0; }
+  .top nav, .side, .next { display: none; }
+  .top .w { height: auto; padding-block: .5rem; }
+  .field > .w, .plain, .end .w { padding-block: 1.25rem; }
   .open, .cols { gap: 1.5rem; }
   .open { grid-template-columns: 1fr 24rem; margin: 0; }
-  .open h1 { font-size: 4rem; }
   .cols { grid-template-columns: repeat(3, 1fr); }
   .cols ul { padding-left: 1.4rem; }
-  .open { padding-inline: 1rem; }
-  .end { padding-block: 1rem 0; background: none; color: inherit; }
-  .end .big { font-size: 1.7rem; }
+  .study.beedy, .end { background: none; }
 }
 </style>
 </head>
 <body>
 
-<header class="w top">
-  <a class="me" href="../">Yonathan Goldschmidt</a>
-  <nav aria-label="Main">
-    <a href="../#work">Work</a>
-    <a href="../#about">About</a>
-    <a href="../Yonathan-Goldschmidt-CV-Product-Manager.pdf">CV</a>
-    <a href="mailto:yonathan.egr@gmail.com">Email</a>
-  </nav>
+<header class="top">
+  <div class="w">
+    <a class="me" href="../">Yonathan Goldschmidt</a>
+    <nav aria-label="Main">
+      <a href="../#work">Work</a>
+      <a href="../#about">About</a>
+    </nav>
+    <div class="side">
+      <a class="btn sm ghost" href="../Yonathan-Goldschmidt-CV-Product-Manager.pdf">CV</a>
+      <a class="btn sm" href="mailto:yonathan.egr@gmail.com">Email</a>
+    </div>
+  </div>
 </header>
 
 <main>
