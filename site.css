@@ -171,6 +171,7 @@ footer p { margin: 1.25rem 0 0; font-size: 0.88rem; color: #b8c3cf; }
 @media (min-width: 48rem) {
   .phones { display: grid; overflow: visible; padding-bottom: 0; gap: 1.5rem; }
   .phones.two { grid-template-columns: repeat(2, minmax(0, 17rem)); }
+  .phones.wide { grid-template-columns: repeat(2, minmax(0, 1fr)); max-width: 60rem; }
   .phones.three { grid-template-columns: repeat(3, minmax(0, 17rem)); row-gap: 2.25rem; }
 }
 .compare { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 0.75rem; align-items: start; margin: 2rem 0 0; max-width: 46rem; }
