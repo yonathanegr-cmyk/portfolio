@@ -4,13 +4,13 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>How I ship with AI agents · Yonathan Goldschmidt</title>
-<meta name="description" content="How one designer ships a production product with AI coding agents: briefs, pull requests and the checks that guard them.">
+<meta name="description" content="How one designer ships a production product with AI coding agents, told through one screen: brief, prototype, first build, fix.">
 <meta name="theme-color" content="#172d44">
 <link rel="canonical" href="https://yonathanegr-cmyk.github.io/portfolio/case/agents/">
 <meta property="og:type" content="article">
 <meta property="og:url" content="https://yonathanegr-cmyk.github.io/portfolio/case/agents/">
 <meta property="og:title" content="How I ship with AI agents">
-<meta property="og:description" content="How one designer ships a production product with AI coding agents: briefs, pull requests and the checks that guard them.">
+<meta property="og:description" content="How one designer ships a production product with AI coding agents, told through one screen: brief, prototype, first build, fix.">
 <meta property="og:image" content="https://yonathanegr-cmyk.github.io/portfolio/img/og.jpg">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -23,9 +23,18 @@
 <header class="hero">
   <div class="wrap">
     <p class="back"><a class="pd-only" href="../../">Yonathan Goldschmidt</a><a class="pm-only" href="../../pm/">Yonathan Goldschmidt</a> / Process</p>
-    <p class="kicker">Beedy · Process · 2026</p>
+    <p class="kicker">Beedy · Process · One screen, October 16, 2026</p>
     <h1>How I ship with AI agents</h1>
-    <p class="lead">Beedy has no engineering team. I write the brief, AI coding agents (Claude Code, Codex) write the code as pull requests, and nothing reaches production unless the checks pass.</p>
+    <dl class="facts">
+      <div><dt>Me</dt><dd>The brief, the feedback on the prototype and the final call. Beedy has no engineering team.</dd></div>
+      <div><dt>AI agents</dt><dd>Claude Code and Codex write the code, as pull requests.</dd></div>
+      <div><dt>In 2026</dt><dd>3,004 merged pull requests, more than 65,000 unit tests, 17 custom checks.</dd></div>
+    </dl>
+    <figure class="hero-shot">
+      <img src="img/proto.jpg" width="1600" height="1000" alt="Clickable prototype of the offers page: a map of Miami with three priced offers, and a panel listing them with a total of $5,432 for Atlantic Plumbing.">
+      <img class="phone" src="img/proto-m.jpg" width="600" height="1298" alt="The same prototype page on a phone.">
+    </figure>
+    <p class="note">The prototype: clickable, sample data, in French. My messages below are translated from French.</p>
   </div>
 </header>
 
@@ -33,16 +42,50 @@
   <section class="section">
     <div class="wrap">
       <div class="body">
-        <ul>
-          <li><strong>2,917 merged pull requests</strong> in 2026. The main branch is protected: type checks, lint, more than 13,000 unit tests and integration tests on a real PostgreSQL database run on every one.</li>
-          <li><strong>17 custom checks.</strong> When a mistake compiles and passes the tests, I turn it into a rule that fails the build. One stops the AI-written project summary from being saved before the client's address is stripped out. Another stops a paid payment from leaving the "paid" state outside three approved refund paths.</li>
-          <li><strong>The design system is tested too.</strong> A test fails if a color copied by hand drifts from its token, and another flags a CSS class used in the markup that has no style behind it.</li>
-          <li><strong>Reviews by separate agents.</strong> On the request flow audit, every finding was re-checked by another agent before anything was fixed. The verifier lowered 25 of 57 severities.</li>
-          <li><strong>Real screens.</strong> The 8 demo videos are recorded from the product itself, not from mockups.</li>
-        </ul>
-        <p class="video"><a href="https://www.youtube.com/playlist?list=PLJ3RMMdpBX48">Watch the 8 demo videos</a> · <a class="pd-only" href="../../">Back to all work</a><a class="pm-only" href="../../pm/">Back to all work</a></p>
+        <p class="kicker">The example</p>
+        <h2>The offer comparison, from brief to fix</h2>
+      </div>
+      <ol class="decisions">
+        <li>
+          <p class="kicker">Step 1</p>
+          <h3>A short brief</h3>
+          <p>I asked for a new ordering flow, in the style of the home page. The agent started to code. I stopped it: "Make the mockups first."</p>
+        </li>
+        <li>
+          <p class="kicker">Step 2</p>
+          <h3>A prototype to click through</h3>
+          <p>Six screens, and six versions in one morning, from my feedback. In the comparison, the total comes first, then the fees and taxes.</p>
+        </li>
+        <li>
+          <p class="kicker">Step 3</p>
+          <h3>A build by agents</h3>
+          <p>I wrote: "Build all of it, exactly like the prototype." The first build passed all five required checks and was merged. It was still wrong.</p>
+        </li>
+      </ol>
+      <div class="phones three">
+        <figure><img src="img/proto-compare-m.jpg" width="600" height="1298" loading="lazy" alt="Prototype comparison on a phone, in French: estimated total 5,432 dollars on the first row, then service, service fee and taxes."><figcaption>Prototype: the total on the first row.</figcaption></figure>
+        <figure><img src="img/first-build-m.jpg" width="600" height="1298" loading="lazy" alt="First build of the comparison: service amount $20,445, then availability, duration and reviews. There is no fee row and no total."><figcaption>First build: no fees, no total. Rebuilt from its commit, sample data.</figcaption></figure>
+        <figure><img src="../compare/img/table-m.jpg" width="600" height="1298" loading="lazy" alt="The comparison today: service amount $20,445, Beedy service fee, match fee, and a total of $21,862.80."><figcaption>Today: the fees and the total are back, below the price.</figcaption></figure>
       </div>
     </div>
+  </section>
+
+  <section class="section alt">
+    <div class="wrap"><div class="body">
+      <p class="kicker">What went wrong</p>
+      <h2>Every check was green, and the total was missing</h2>
+      <p>I looked at the result and wrote: "Things from the prototype are missing. Check again." The agent compared the two, screen by screen. The fees and the total were gone, and no test had noticed. The fix was merged the same afternoon. Then I sent two other screens back for the same reason.</p>
+      <p><strong>What I learned.</strong> A green check proves that the code runs. It does not prove that the screen is the one I approved.</p>
+    </div></div>
+  </section>
+
+  <section class="section">
+    <div class="wrap"><div class="body">
+      <p class="kicker">The guardrails</p>
+      <h2>Some mistakes get their own check</h2>
+      <p>Some errors can compile and pass every test. Those get a check of their own, and the build fails. One stops the AI-written job summary from being saved before the client's address is removed. Another protects payments already marked as paid.</p>
+      <p class="video"><a href="https://youtu.be/icHGkOKjvtI">Watch a homeowner compare offers, 60&nbsp;s</a> · <a class="pd-only" href="../compare/">Read the comparison study</a><a class="pm-only" href="../compare/#pm">Read the comparison study</a> · <a class="pd-only" href="../../">Back to all work</a><a class="pm-only" href="../../pm/">Back to all work</a></p>
+    </div></div>
   </section>
 </main>
 
