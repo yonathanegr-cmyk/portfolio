@@ -30,10 +30,10 @@ a:hover { text-decoration-thickness: 3px; }
 
 /* ouverture : la photo se place à droite dès qu'elle existe */
 .intro { display: grid; gap: var(--gap); padding-block: clamp(1.75rem, 4vw, 3.5rem) clamp(2.25rem, 4vw, 3.25rem); }
-.intro h1 { font-size: clamp(2.35rem, 5.6vw, 4.75rem); line-height: 1.03; }
+.intro h1 { font-size: clamp(2.8rem, 8vw, 4.75rem); line-height: 1.03; }
 .intro p { margin-top: 1.25rem; color: var(--soft); }
 .intro .photo { width: 9rem; }
-@media (min-width: 56rem) { .intro:has(.photo) { grid-template-columns: 1fr 14rem; align-items: end; } .intro:has(.photo) h1 { font-size: clamp(2.35rem, 4.6vw, 4.1rem); } .intro .photo { width: 100%; } }
+@media (min-width: 56rem) { .intro:has(.photo) { grid-template-columns: 1fr 14rem; align-items: end; } .intro:has(.photo) h1 { font-size: clamp(3.4rem, 6.2vw, 5.6rem); line-height: .98; } .intro .photo { width: 100%; } }
 
 /* un aplat de couleur par projet */
 .field { padding-block: clamp(2.5rem, 5vw, 4.5rem); }
