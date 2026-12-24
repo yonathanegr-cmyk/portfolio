@@ -88,7 +88,7 @@ figcaption { margin-top: .6rem; }
 .about, .line { border-top: 1px solid var(--rule); }
 .about dl, .facts { display: grid; grid-template-columns: max-content 1fr; gap: .6rem 1.75rem; }
 .about dt, .facts dt { color: var(--soft); font-variant-numeric: tabular-nums; }
-.facts { max-width: 40rem; }
+.facts { max-width: 40rem; align-content: start; }
 .facts dt { color: inherit; font-weight: 600; }
 
 /* étude : un chapitre de Beedy */
@@ -99,6 +99,7 @@ figcaption { margin-top: .6rem; }
 .open { display: grid; gap: 1.5rem var(--gap); margin-bottom: 2.25rem; }
 .open h1 { font-size: clamp(2.8rem, 7vw, 5.6rem); line-height: .97; }
 .open p + p { margin-top: .75rem; }
+.open:last-child { margin-bottom: 0; }
 @media (min-width: 68rem) { .open { grid-template-columns: 1fr 24rem; align-items: end; } }
 .t { margin-bottom: 1.75rem; }
 .note { max-width: 40rem; margin-top: 1.5rem; }
@@ -125,6 +126,20 @@ figcaption { margin-top: .6rem; }
 .bars span { flex: 1 1 0; padding: 1.75rem .75rem; background: #e9ecef; white-space: nowrap; }
 .bars .paid { background: var(--beedy); font-weight: 600; }
 @media (max-width: 55.99rem) { .bars { grid-template-columns: 1fr 1fr; } .bars dd { flex-direction: column; height: 26rem; } .bars span { padding: .75rem; } }
+
+/* page Product Manager et brief */
+.two + .facts { margin-top: 2rem; }
+.cols { display: grid; gap: 2.5rem var(--gap); }
+.cols h2 { font-size: 2.1rem; line-height: 1; }
+.cols p, .cols ul { margin: .75rem 0 0; }
+.cols ul { padding-left: 1.1rem; }
+@media (min-width: 60rem) { .cols { grid-template-columns: repeat(3, 1fr); } }
+.flow { width: 100%; border-collapse: collapse; font-variant-numeric: tabular-nums; }
+.flow caption { padding-bottom: 1rem; text-align: left; }
+.flow th, .flow td { padding: .75rem 1rem .75rem 0; border-top: 1px solid var(--rule); text-align: left; vertical-align: top; }
+.flow th { font-weight: 600; }
+.flow span { display: block; color: var(--soft); }
+@media (max-width: 29.99rem) { .flow { font-size: 1rem; } .flow th, .flow td { padding-right: .5rem; } }
 
 .next { display: block; padding-block: 2.5rem 3rem; text-decoration: none; }
 .next .big { font-size: clamp(3.25rem, 9vw, 7rem); line-height: 1; }

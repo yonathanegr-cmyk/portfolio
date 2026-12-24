@@ -3,80 +3,124 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Yonathan Goldschmidt · Product Manager, 0→1</title>
-<meta name="description" content="Founder of Beedy, a marketplace where US homeowners put construction work out to bid and pay for it step by step. I decide what to build, design it, and ship it with AI coding agents. Three case studies.">
-<meta name="theme-color" content="#172d44">
+<title>Yonathan Goldschmidt · Product manager and builder</title>
+<meta name="description" content="I decide what to build, then build it with AI. Founder of Beedy, a marketplace where Florida homeowners compare building offers and pay one step at a time.">
+<meta name="theme-color" content="#ffc72c">
 <link rel="canonical" href="https://yonathanegr-cmyk.github.io/portfolio/pm/">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://yonathanegr-cmyk.github.io/portfolio/pm/">
-<meta property="og:title" content="Yonathan Goldschmidt · Product Manager, 0→1">
-<meta property="og:description" content="Founder of Beedy. I decide what to build, design it, and ship it with AI coding agents. Three case studies.">
+<meta property="og:title" content="Yonathan Goldschmidt · Product manager and builder">
+<meta property="og:description" content="I decide what to build, then build it with AI. Founder of Beedy, a marketplace where Florida homeowners compare building offers and pay one step at a time.">
 <meta property="og:image" content="https://yonathanegr-cmyk.github.io/portfolio/img/og.jpg">
-<meta property="og:image:width" content="1200">
-<meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap">
-<link rel="stylesheet" href="../site.css">
+<link rel="preload" href="../fonts/barlow-semi-condensed-600.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath fill='%23ffc72c' d='M0 0h32v32H0z'/%3E%3Cpath d='m9 7 7 10 7-10M16 17v9' fill='none' stroke='%2314181d' stroke-width='4'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="../style.css">
 </head>
 <body>
-<!-- Entrée Product Manager. Les études sont les pages de ../case/, partagées avec ../index.html :
-     les liens portent #pm pour que l'étude renvoie ici (voir site.css, .pm-only). -->
+<!-- Entrée Product Manager. Les études de ../case/ sont partagées avec ../index.html :
+     les liens portent #pm pour que l'étude renvoie ici (voir ../pm.js). -->
 
-<header class="hero">
-  <div class="wrap">
-    <p class="kicker">Founder and Product Manager · Herzliya, Israel</p>
-    <h1>Yonathan Goldschmidt</h1>
-    <p class="lead">I decide what to build, design it, and ship it with AI coding agents. I founded Beedy, a construction marketplace live in Florida.</p>
-    <ul class="cta">
-      <li><a class="btn primary" href="https://beedy.app">beedy.app</a></li>
-      <li><a class="btn" href="https://youtu.be/icHGkOKjvtI">Watch a 60&nbsp;s demo</a></li>
-      <li><a class="btn" href="Yonathan-Goldschmidt-CV-Product-Manager.pdf">CV (PDF)</a></li>
-    </ul>
-  </div>
+<header class="w top">
+  <a class="me" href="./" aria-current="page">Yonathan Goldschmidt</a>
+  <nav aria-label="Main">
+    <a href="#work">Work</a>
+    <a href="#about">About</a>
+    <a href="Yonathan-Goldschmidt-CV-Product-Manager.pdf">CV</a>
+    <a href="mailto:yonathan.egr@gmail.com">Email</a>
+  </nav>
 </header>
 
 <main>
-  <section class="work wrap" id="work" aria-label="Selected work">
-    <ol class="cards three">
-      <li><a class="card" href="../case/steps/#pm">
-        <img src="../img/03-step.jpg" width="1600" height="1000" alt="">
-        <p class="kicker">Staged payment</p>
-        <h2>Paying step by step, on evidence</h2>
-      </a></li>
-      <li><a class="card" href="../case/request/#pm">
-        <img src="../case/request/img/hero-desktop.jpg" width="1600" height="1000" loading="lazy" alt="">
-        <p class="kicker">Homeowner request</p>
-        <h2>A request a contractor can price</h2>
-      </a></li>
-      <li><a class="card" href="../case/compare/#pm">
-        <img src="../img/02-compare.jpg" width="1600" height="1000" loading="lazy" alt="">
-        <p class="kicker">Offer comparison</p>
-        <h2>Comparing offers on the same rows</h2>
-      </a></li>
-    </ol>
+  <section class="w intro">
+    <div>
+      <h1>I decide what to build, then build it with AI.</h1>
+      <p>Product manager, builder and founder of Beedy. Herzliya.</p>
+    </div>
+    <img class="photo" src="../img/home/yonathan.webp" width="624" height="780" alt="Yonathan Goldschmidt">
   </section>
 
-  <section class="section alt">
-    <div class="wrap"><dl class="facts">
-      <div><dt>Brief</dt><dd><a href="brief/">Staged payment, on one page</a></dd></div>
-      <div><dt>Process</dt><dd><a href="../case/agents/#pm">How I ship with AI agents</a></dd></div>
-      <div><dt>Before Beedy</dt><dd>Freelance UX designer at FundingRock, a trading platform, 2024 to 2026. Before that, sales, including managing three coaches.</dd></div>
-    </dl></div>
+  <section class="field beedy" id="work">
+    <div class="w">
+      <div class="head">
+        <h2>Beedy</h2>
+        <p>Florida homeowners compare building offers and pay one step at a time. I set the scope, the pricing and the launch. Live since September 2026.<br><a href="https://beedy.app">beedy.app</a>, or <a href="https://youtu.be/icHGkOKjvtI">a 60&nbsp;second demo</a></p>
+      </div>
+      <picture class="screen">
+        <source media="(max-width: 47.99rem)" srcset="../img/home/map-phone.webp" width="1170" height="1660">
+        <img src="../img/home/map.webp" width="2360" height="1360" alt="Beedy offers page: a map of Miami with the price of each contractor, and the list of three offers on the right.">
+      </picture>
+      <ol class="path">
+        <li><a href="../case/request/#pm">
+          <div class="screen"><img src="../img/home/ask.webp" width="1170" height="1227" loading="lazy" alt=""></div>
+          <h3>Ask</h3>
+          <p>No photo used to mean no request. Now it goes out.</p>
+        </a></li>
+        <li><a href="../case/compare/#pm">
+          <div class="screen"><img src="../img/home/compare.webp" width="1078" height="1131" loading="lazy" alt=""></div>
+          <h3>Compare</h3>
+          <p>Fees used to appear at checkout. Now they show before the choice.</p>
+        </a></li>
+        <li><a href="../case/steps/#pm">
+          <div class="screen"><img src="../img/home/pay.webp" width="1094" height="1147" loading="lazy" alt=""></div>
+          <h3>Pay</h3>
+          <p>Checkout used to charge the whole job. Now it charges the first steps.</p>
+        </a></li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="w plain split">
+    <div>
+      <h2><a href="../case/agents/#pm">How I build with AI</a></h2>
+      <p>Claude Code and Codex write the code. I say what to build and send back what is wrong.</p>
+    </div>
+    <div>
+      <div class="two">
+        <figure>
+          <div class="screen"><img src="../img/home/first-build.webp" width="1030" height="961" loading="lazy" alt="Offer table without a total: service amount, availability, duration, reviews, distance."></div>
+          <figcaption>First build: every check green, no total</figcaption>
+        </figure>
+        <figure>
+          <div class="screen mark" style="--t:64.8%;--h:15.2%"><img src="../img/home/live.webp" width="1030" height="961" loading="lazy" alt="The same table with the service fee and a row for the total including fees and taxes, $21,983.69."></div>
+          <figcaption>Sent back, then live</figcaption>
+        </figure>
+      </div>
+      <dl class="facts">
+        <dt>3,004</dt><dd>merged pull requests in 2026</dd>
+        <dt>65,000</dt><dd>unit tests</dd>
+        <dt>Built on</dt><dd>React, Node, PostgreSQL, Stripe</dd>
+      </dl>
+    </div>
+  </section>
+
+  <section class="w plain split line">
+    <div>
+      <h2><a href="brief/">A brief on one page</a></h2>
+      <p>Paying step by step</p>
+    </div>
+    <dl class="facts">
+      <dt>Goal</dt><dd>Pay one step ahead, never the whole job</dd>
+      <dt>Left out</dt><dd>Bank transfers and wallets</dd>
+      <dt>Success</dt><dd>Jobs that reach the last payout</dd>
+    </dl>
+  </section>
+
+  <section class="w plain split about" id="about">
+    <h2>About</h2>
+    <dl>
+      <dt>2025 to now</dt><dd>Beedy, founder and product manager</dd>
+      <dt>2024 to 2026</dt><dd>FundingRock, a trading platform, freelance UX designer</dd>
+      <dt>Before</dt><dd>Sales, then managing three coaches</dd>
+      <dt>Languages</dt><dd>French (native), Hebrew (bilingual)</dd>
+    </dl>
   </section>
 </main>
 
-<footer id="contact">
-  <div class="wrap">
-    <h2>Contact</h2>
-    <ul>
-      <li><a href="mailto:yonathan.egr@gmail.com">yonathan.egr@gmail.com</a></li>
-      <li><a href="https://www.linkedin.com/in/yonathan-g-806021127">LinkedIn</a></li>
-      <li><a href="https://beedy.app">beedy.app</a></li>
-      <li><a href="Yonathan-Goldschmidt-CV-Product-Manager.pdf">CV (PDF)</a></li>
-    </ul>
-    <p>French (native), Hebrew (bilingual). Beedy screens use sample data.</p>
+<footer class="end">
+  <div class="w">
+    <a class="big" href="mailto:yonathan.egr@gmail.com">yonathan.egr@gmail.com</a>
+    <p><a href="https://www.linkedin.com/in/yonathan-g-806021127">LinkedIn</a>, <a href="Yonathan-Goldschmidt-CV-Product-Manager.pdf">CV</a>. Screens show sample data.</p>
   </div>
 </footer>
 

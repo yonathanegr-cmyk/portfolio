@@ -4,139 +4,127 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>One-page brief: paying step by step · Yonathan Goldschmidt</title>
-<meta name="description" content="One-page product brief: paying for construction work step by step. Problem, goals, limits, payment schedule and metrics.">
-<meta name="theme-color" content="#172d44">
+<meta name="description" content="One-page product brief: paying for construction work step by step. Goals, limits, payment schedule and metrics.">
+<meta name="theme-color" content="#ffc72c">
 <link rel="canonical" href="https://yonathanegr-cmyk.github.io/portfolio/pm/brief/">
 <meta property="og:type" content="article">
 <meta property="og:url" content="https://yonathanegr-cmyk.github.io/portfolio/pm/brief/">
 <meta property="og:title" content="One-page brief: paying step by step">
-<meta property="og:description" content="One-page product brief: paying for construction work step by step. Problem, goals, limits, payment schedule and metrics.">
+<meta property="og:description" content="One-page product brief: paying for construction work step by step. Goals, limits, payment schedule and metrics.">
 <meta property="og:image" content="https://yonathanegr-cmyk.github.io/portfolio/img/03-step.jpg">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap">
-<link rel="stylesheet" href="../../site.css">
+<link rel="preload" href="../../fonts/barlow-semi-condensed-600.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath fill='%23ffc72c' d='M0 0h32v32H0z'/%3E%3Cpath d='m9 7 7 10 7-10M16 17v9' fill='none' stroke='%2314181d' stroke-width='4'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="../../style.css">
 <style>
 /* À l'impression, le brief tient sur une feuille A4 */
 @media print {
   @page { size: A4; margin: 11mm; }
   html { font-size: 10.5px; }
-  body { line-height: 1.45; }
-  .wrap { padding: 0; }
-  .hero .wrap, .section { padding-top: 0.9rem; padding-bottom: 0.9rem; }
-  .hero h1 { font-size: 2.6rem; }
-  .cs .hero h1, .cs .hero .lead, .cs .section h2 { max-width: none; }
-  .section h2 { font-size: 1.7rem; }
-  .facts, .decisions { grid-template-columns: repeat(3, 1fr); gap: 1.5rem; margin-top: 1rem; }
-  .decisions ul { padding-left: 1.3rem; }
-  .flow { margin-top: 0.8rem; max-width: none; }
-  .flow th, .flow td { padding: 0.35rem 0.75rem 0.35rem 0; }
-  .video, .back { display: none; }
-  footer { padding: 0.9rem 0 0; background: none; }
-  footer h2, footer a { color: var(--ink); }
+  .w { width: 100%; }
+  .top nav, .next { display: none; }
+  .field, .plain { padding-block: 1.25rem; }
+  .open, .cols { gap: 1.5rem; }
+  .open { grid-template-columns: 1fr 24rem; margin: 0; }
+  .open h1 { font-size: 4rem; }
+  .cols { grid-template-columns: repeat(3, 1fr); }
+  .cols ul { padding-left: 1.4rem; }
+  .open { padding-inline: 1rem; }
+  .end { padding-block: 1rem 0; background: none; color: inherit; }
+  .end .big { font-size: 1.7rem; }
 }
 </style>
 </head>
-<body class="cs">
+<body>
 
-<header class="hero">
-  <div class="wrap">
-    <p class="back"><a href="../">Yonathan Goldschmidt</a> / Brief</p>
-    <p class="kicker">Beedy · One-page brief · Staged payment</p>
-    <h1>Pay for a job one step at a time</h1>
-    <p class="lead">Beedy promised payment in stages. Checkout charged the whole job up front.</p>
-    <dl class="facts">
-      <div><dt>For</dt><dd>US homeowners and contractors.</dd></div>
-      <div><dt>Status</dt><dd>Live since November 2026.</dd></div>
-      <div><dt>Written</dt><dd>December 2026, after launch.</dd></div>
-    </dl>
-  </div>
+<header class="w top">
+  <a class="me" href="../">Yonathan Goldschmidt</a>
+  <nav aria-label="Main">
+    <a href="../#work">Work</a>
+    <a href="../#about">About</a>
+    <a href="../Yonathan-Goldschmidt-CV-Product-Manager.pdf">CV</a>
+    <a href="mailto:yonathan.egr@gmail.com">Email</a>
+  </nav>
 </header>
 
 <main>
-  <section class="section">
-    <div class="wrap">
-      <h2>Goals, limits and metrics</h2>
-      <ul class="decisions">
-        <li>
-          <h3>Goals</h3>
-          <ul>
-            <li>Pay one step ahead, never the whole job.</li>
-            <li>Never start a step that is not paid for.</li>
-            <li>Show every charge before the first payment.</li>
-          </ul>
-        </li>
-        <li>
-          <h3>Not in the first version</h3>
-          <ul>
-            <li>Bank transfers and wallets.</li>
-            <li>Jobs without agreed steps.</li>
-          </ul>
-        </li>
-        <li>
-          <h3>How I will judge it</h3>
-          <ul>
-            <li><strong>Success:</strong> jobs that reach the last payout.</li>
-            <li><strong>Speed:</strong> from "ready" to "approved".</li>
-            <li><strong>Guardrail:</strong> later charges that fail.</li>
-          </ul>
-          <p>Targets after the first finished jobs.</p>
-        </li>
-      </ul>
+  <section class="field beedy study">
+    <div class="w open">
+      <h1>Pay for a job one step at a time</h1>
+      <div>
+        <p>Beedy promised payment in stages. Checkout charged the whole job up front.</p>
+        <p>Live since November 2026. Brief written in December, after launch.</p>
+      </div>
     </div>
   </section>
 
-  <section class="section alt">
-    <div class="wrap">
-      <h2>Each approval moves the money</h2>
-      <table class="flow">
-        <caption>A $24,000 kitchen, plus $1,688 in fees. Sample data.</caption>
-        <thead><tr><th scope="col">When</th><th scope="col">The homeowner pays</th><th scope="col">The contractor receives</th></tr></thead>
-        <tbody>
-          <tr><th scope="row">Checkout</th><td>$5,565.73<span>Diagnostic and demolition</span></td><td class="none">Nothing</td></tr>
-          <tr><th scope="row">Diagnostic approved</th><td>$9,633.00<span>Cabinets and countertops</span></td><td>$1,200</td></tr>
-          <tr><th scope="row">Demolition approved</th><td>$5,351.67<span>Finish</span></td><td>$4,000</td></tr>
-          <tr><th scope="row">Cabinets approved</th><td class="none">Nothing</td><td>$9,000</td></tr>
-          <tr><th scope="row">Finish approved</th><td>$5,137.60<span>Last 20%</span></td><td>$5,000</td></tr>
-          <tr><th scope="row">14 days later</th><td class="none">Nothing</td><td>$4,800<span>Last 20%</span></td></tr>
-        </tbody>
-      </table>
+  <section class="w plain cols">
+    <div>
+      <h2>Goals</h2>
+      <ul>
+        <li>Pay one step ahead, never the whole job.</li>
+        <li>Never start a step that is not paid for.</li>
+        <li>Show every charge before the first payment.</li>
+      </ul>
+    </div>
+    <div>
+      <h2>Not in the first version</h2>
+      <ul>
+        <li>Bank transfers and wallets.</li>
+        <li>Jobs without agreed steps.</li>
+      </ul>
+    </div>
+    <div>
+      <h2>How I will judge it</h2>
+      <ul>
+        <li>Success: jobs that reach the last payout.</li>
+        <li>Speed: from "ready" to "approved".</li>
+        <li>Guardrail: later charges that fail.</li>
+      </ul>
+      <p>Targets after the first finished jobs.</p>
     </div>
   </section>
 
-  <section class="section">
-    <div class="wrap">
-      <h2>One change, two risks</h2>
-      <ul class="decisions">
-        <li>
-          <h3>I changed the payout rule</h3>
-          <p>First, one payout 14 days after the end. But a contractor may need to buy materials. Now each approval pays, and only the last 20% waits.</p>
-        </li>
-        <li>
-          <h3>A later charge can fail</h3>
-          <p>The step does not start until it is paid.</p>
-        </li>
-        <li>
-          <h3>We may need to stop</h3>
-          <p>A switch closes it for new orders. Jobs in progress keep their rule.</p>
-        </li>
-      </ul>
-      <p class="video"><a href="../../case/steps/#pm">See the case study</a> · <a href="../">Back to all work</a></p>
+  <section class="w plain line">
+    <h2 class="t">Each approval moves the money</h2>
+    <table class="flow">
+      <caption>A $24,000 kitchen, plus $1,688 in fees. Sample data.</caption>
+      <thead><tr><th scope="col">When</th><th scope="col">The homeowner pays</th><th scope="col">The contractor receives</th></tr></thead>
+      <tbody>
+        <tr><th scope="row">Checkout</th><td>$5,565.73<span>Diagnostic and demolition</span></td><td>Nothing</td></tr>
+        <tr><th scope="row">Diagnostic approved</th><td>$9,633.00<span>Cabinets and countertops</span></td><td>$1,200</td></tr>
+        <tr><th scope="row">Demolition approved</th><td>$5,351.67<span>Finish</span></td><td>$4,000</td></tr>
+        <tr><th scope="row">Cabinets approved</th><td>Nothing</td><td>$9,000</td></tr>
+        <tr><th scope="row">Finish approved</th><td>$5,137.60<span>Last 20%</span></td><td>$5,000</td></tr>
+        <tr><th scope="row">14 days later</th><td>Nothing</td><td>$4,800<span>Last 20%</span></td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section class="w plain line cols">
+    <div>
+      <h2>I changed the payout rule</h2>
+      <p>First, one payout 14 days after the end. But a contractor may need to buy materials. Now each approval pays, and only the last 20% waits.</p>
+    </div>
+    <div>
+      <h2>A later charge can fail</h2>
+      <p>The step does not start until it is paid.</p>
+    </div>
+    <div>
+      <h2>We may need to stop</h2>
+      <p>A switch closes it for new orders. Jobs in progress keep their rule.</p>
     </div>
   </section>
 </main>
 
+<a class="next beedy" href="../../case/steps/#pm"><div class="w"><p>The screens</p><p class="big">Pay</p></div></a>
 
-<footer>
-  <div class="wrap">
-    <h2>Yonathan Goldschmidt</h2>
-    <ul>
-      <li><a href="mailto:yonathan.egr@gmail.com">yonathan.egr@gmail.com</a></li>
-      <li><a href="https://www.linkedin.com/in/yonathan-g-806021127">LinkedIn</a></li>
-      <li><a href="../Yonathan-Goldschmidt-CV-Product-Manager.pdf">CV (PDF)</a></li>
-    </ul>
+<footer class="end">
+  <div class="w">
+    <a class="big" href="mailto:yonathan.egr@gmail.com">yonathan.egr@gmail.com</a>
+    <p><a href="https://www.linkedin.com/in/yonathan-g-806021127">LinkedIn</a>, <a href="../Yonathan-Goldschmidt-CV-Product-Manager.pdf">CV</a>. Amounts are sample data.</p>
   </div>
 </footer>
+
 </body>
 </html>
