@@ -15,7 +15,8 @@
       { type: 'Halftone', props: { frequency }, children: [
         { type: 'SolidColor', props: { color: papier } },
         { type: 'RadialGradient', props: { center, radius, colorSpace: 'oklab', stops: stops.map(([color, position]) => ({ color, position })) } },
-        { type: 'SimplexNoise', props: { colorA: '#ffffff', colorB: '#6b6b6b', scale: 0.6, speed: 0.15, blendMode: 'overlay', opacity: 0.7 } },
+        // le bruit fait bouger les points : plus lent ou plus pâle, le mouvement ne se voit plus (mesuré : 3 % des pixels par seconde à speed 0.15)
+        { type: 'SimplexNoise', props: { colorA: '#ffffff', colorB: '#2b2b2b', scale: 1, speed: 0.8, blendMode: 'overlay', opacity: 0.9 } },
       ] },
     ];
     const carte = (stops) => trame('#000000', '#ffffff', { x: 0, y: 1 }, 0.8, 50, stops);
