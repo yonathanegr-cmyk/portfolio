@@ -58,6 +58,7 @@ p a:not(.btn):hover, h2 a:hover, .end .big:hover { text-decoration: underline; t
 .over { margin-bottom: 28px; font-size: 14px; }
 .over b { margin-right: 6px; font-weight: 500; color: var(--navy); }
 .photo { border-radius: 6px; box-shadow: var(--lift); }
+.hero figcaption { margin-top: 14px; font-weight: 500; color: var(--navy); }
 
 /* défilé des outils : la liste est écrite deux fois dans la page, la piste glisse de la moitié de sa largeur puis recommence */
 .tools { border-top: 1px solid var(--line); }
