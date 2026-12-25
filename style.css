@@ -53,8 +53,9 @@ p a:not(.btn):hover, h2 a:hover, .end .big:hover { text-decoration: underline; t
 /* trame de points : image fixe ici, animée par dots.js quand le navigateur le permet */
 .dots { position: absolute; top: 0; right: 0; width: 100%; min-width: 900px; max-width: 1440px; aspect-ratio: 2; background: url(img/home/dots.webp) 0 0 / 100% 100%; pointer-events: none; }
 .hero { position: relative; display: grid; grid-template-columns: minmax(0, 1fr) clamp(220px, 21vw, 300px); gap: clamp(24px, 3.3vw, 48px); align-items: center;
-  padding: clamp(48px, 7.2vw, 104px) clamp(16px, 6.1vw, 88px) clamp(64px, 7.8vw, 112px) clamp(16px, 7.2vw, 104px); }
+  padding: clamp(48px, 4.5vw, 64px) clamp(16px, 6.1vw, 88px) clamp(48px, 4vw, 56px) clamp(16px, 7.2vw, 104px); }
 .hero h1 { max-width: 40rem; }
+.who { margin-top: 1.25rem; font-size: 1.125rem; color: var(--navy); }
 .over { margin-bottom: 28px; font-size: 14px; }
 .over b { margin-right: 6px; font-weight: 500; color: var(--navy); }
 .photo { border-radius: 6px; box-shadow: var(--lift); }
@@ -80,14 +81,23 @@ p a:not(.btn):hover, h2 a:hover, .end .big:hover { text-decoration: underline; t
 .sec > .w > h2 { max-width: 44rem; }
 .tintbg { background: var(--tint); }
 
+.headrow { display: flex; flex-wrap: wrap; align-items: end; justify-content: space-between; gap: 1.5rem 3rem; }
+.headrow h2 { max-width: 44rem; }
+.headrow p { margin-top: 12px; }
+.headrow .acts { margin-top: 0; }
 .bento { display: grid; grid-template-columns: repeat(12, 1fr); gap: 16px; margin-top: 48px; }
 .card { position: relative; height: clamp(420px, 37.5vw, 540px); padding: 28px 28px 0; border: 1px solid var(--line); border-radius: 6px; background: #fff; overflow: hidden; isolation: isolate; transition: box-shadow .3s var(--ease); }
 .card:hover { box-shadow: var(--rise); }
 /* trame de points du coin bas gauche : images fixes refaites par outils/dots-cartes.cjs ; z-index -1 (avec isolation sur .card) la garde sous le titre.
    dots.js pose par-dessus un canvas animé, de la même taille, quand le navigateur le permet */
 .card::before, .card > canvas { content: ""; position: absolute; left: 0; bottom: 0; z-index: -1; height: 78%; max-height: 420px; aspect-ratio: 4 / 3; background: var(--dots) 0 0 / 100% 100%; }
-.c5 { grid-column: span 5; }
-.c7 { grid-column: span 7; }
+.c4 { grid-column: span 4; }
+.c6 { grid-column: span 6; }
+/* Ask, Compare, Pay : le numéro dit l'ordre du parcours */
+.steps { counter-reset: n; }
+.steps h3 a::before { counter-increment: n; content: counter(n); margin-right: .6em; color: var(--mute); }
+/* carte étroite (tablette, petite fenêtre) : la capture garde 300 px et déborde également des deux côtés, sinon son texte tombe sous 8 px */
+@media (min-width: 56.26rem) { .steps .shot { width: max(100%, 300px); margin-inline: calc(50% - max(50%, 150px)); } }
 .card h3 { max-width: 13em; padding-right: 44px; }
 .card p { max-width: 24em; margin-top: 6px; padding-right: 44px; }
 /* le lien du titre couvre toute la carte : le titre et le lien restent non positionnés pour que ::after se cale sur .card */
@@ -100,13 +110,10 @@ p a:not(.btn):hover, h2 a:hover, .end .big:hover { text-decoration: underline; t
 .cmp { --dots: url(img/home/dots-cmp.webp); }
 .pay { --dots: url(img/home/dots-pay.webp); }
 .ai { --dots: url(img/home/dots-ai.webp); }
-.ask .shot { width: 84%; margin-inline: auto; }
+.ask .shot, .pay .shot { margin-inline: auto; }
+.pay .shot img { margin-top: -24%; } /* la capture commence au milieu de la carte précédente : on ouvre sur le panneau d'approbation */
 .bar { display: flex; gap: 5px; padding: 9px 12px; border-bottom: 1px solid var(--line); background: var(--tint); }
 .bar i { width: 7px; height: 7px; border-radius: 50%; background: #cbd6e2; }
-.pay h3 { max-width: 11em; }
-.pay p { max-width: 15em; }
-.pay .shot { position: absolute; top: 112px; right: 6.2%; width: 60.4%; margin: 0; }
-.pay:has(p) .shot { top: 152px; }
 .ab { position: relative; display: grid; grid-template-columns: repeat(10, 1fr); margin-top: 28px; }
 .ab .shot { grid-row: 1; margin: 0; }
 .ab .shot:first-child { grid-column: 1 / 8; margin-bottom: 26%; }
@@ -115,9 +122,10 @@ p a:not(.btn):hover, h2 a:hover, .end .big:hover { text-decoration: underline; t
 .tag.on { background: var(--accent); box-shadow: none; color: #fff; }
 
 .nums > .w { padding-block: 56px; }
-.stats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 40px 16px; text-align: center; }
+.stats { display: grid; grid-template-columns: repeat(4, 1fr); gap: 40px 16px; text-align: center; }
 .stats dt { margin-bottom: 10px; font-size: clamp(40px, 3.35vw, 48px); line-height: 1; letter-spacing: -.02em; color: var(--mute); }
 .stats dd, .under { font-size: 15px; }
+.stats dd { text-wrap: balance; }
 .stats div:first-child dt, .stats div:first-child dd { color: var(--navy); }
 .under { margin-top: 40px; padding-top: 24px; border-top: 1px solid var(--line); text-align: center; }
 
@@ -133,16 +141,20 @@ p a:not(.btn):hover, h2 a:hover, .end .big:hover { text-decoration: underline; t
 .pair .shot:last-child { transform: translateY(32px); }
 
 /* vidéo : une vignette qui lance le lecteur YouTube sur place ; rien ne part vers YouTube avant le clic */
-.film .w { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.5fr); gap: clamp(32px, 4.4vw, 64px); align-items: center; }
-.play, .film iframe { position: relative; display: block; width: 100%; aspect-ratio: 16 / 9; border: 0; border-radius: 6px; overflow: hidden; background: var(--dark); box-shadow: var(--lift); }
+.play, .vid iframe { position: relative; display: block; width: 100%; aspect-ratio: 16 / 9; border: 0; border-radius: 6px; overflow: hidden; background: var(--dark); box-shadow: var(--lift); }
 .play img { height: 100%; object-fit: cover; }
 .play::before, .play::after { content: ""; position: absolute; top: 50%; left: 50%; }
 .play::before { width: 4rem; height: 4rem; margin: -2rem; border-radius: 50%; background: var(--accent); transition: transform .3s var(--ease); }
 .play::after { width: 1.125rem; height: 1.25rem; margin: -.625rem 0 0 -.4375rem; background: #fff; clip-path: polygon(0 0, 100% 50%, 0 100%); }
 .play:hover::before { transform: scale(1.08); }
+.vid h3 { max-width: none; }
+.vid .play, .vid iframe { margin-top: 28px; box-shadow: none; }
 
 .about .w { display: grid; grid-template-columns: 1fr 2fr; gap: clamp(40px, 4.4vw, 64px); }
 .about h2 + p { margin-top: 12px; }
+.logo { margin-bottom: 24px; }
+.headrow .logo { width: auto; height: 36px; }
+.about .logo { width: 200px; border-radius: 6px; } /* logo du client, fourni sur fond sombre */
 h2 a::after { content: ""; display: inline-block; width: .3em; height: .3em; margin-left: .45em; border: solid var(--accent); border-width: 2px 2px 0 0; transform: rotate(45deg); vertical-align: .18em; }
 .about dl div { display: grid; grid-template-columns: 10em 1fr; gap: 16px; padding-block: 16px; border-top: 1px solid var(--line); }
 .about dl div:last-child { border-bottom: 1px solid var(--line); }
@@ -263,14 +275,13 @@ table.flow { width: 100%; border-collapse: collapse; font-variant-numeric: tabul
   .hero { grid-template-columns: 1fr; gap: 40px; padding: 48px 16px 64px; }
   .photo { width: 220px; }
   .bento { margin-top: 32px; }
-  .c5, .c7 { grid-column: span 12; }
+  .c4, .c6 { grid-column: span 12; }
   .card { height: auto; padding: 24px 20px 0; }
   .shot { border-radius: 6px 6px 0 0; }
-  .pay .shot, .pay:has(p) .shot { position: relative; top: 0; right: 0; width: 84%; margin: 28px auto 0; }
   .ask .shot, .pay .shot { max-width: 420px; }
   .ab { max-width: 460px; margin-inline: auto; padding-bottom: 24px; }
   .ab .shot, .pair .shot { border-radius: 6px; }
-  .stats, .dark .w, .about .w, .film .w { grid-template-columns: 1fr; }
+  .stats, .dark .w, .about .w { grid-template-columns: 1fr; }
   .dark::before { height: 280px; }
   .about dl div { grid-template-columns: 7.5em 1fr; }
   .end .big { font-size: 1.375rem; }
